@@ -1,0 +1,338 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     14009,        330]
+NotebookOptionsPosition[     13520,        313]
+NotebookOutlinePosition[     13920,        329]
+CellTagsIndexPosition[     13877,        326]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"f", "=", 
+    RowBox[{"Function", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",",
+         "h", ",", "z", ",", "a"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"h", " ", 
+          RowBox[{"(", 
+           RowBox[{"1", "-", "h"}], ")"}]}], "-", 
+         RowBox[{"\[Eta]", " ", "h", " ", "z"}], "+", 
+         RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+        RowBox[{
+         RowBox[{"\[Delta]", " ", "h", " ", "z"}], "-", 
+         RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+        RowBox[{"\[Sigma]", " ", "a", " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", "a"}], ")"}]}]}], "}"}]}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\n", 
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{"Module", "[", 
+    RowBox[{
+     RowBox[{"{", "sol", "}"}], ",", 
+     RowBox[{
+      RowBox[{"sol", "=", 
+       RowBox[{
+        RowBox[{"NDSolve", "[", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{
+             RowBox[{
+              RowBox[{"h", "'"}], "[", "t", "]"}], "==", 
+             RowBox[{
+              RowBox[{"f", "[", 
+               RowBox[{
+               "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", 
+                "\[Eta]", ",", 
+                RowBox[{"h", "[", "t", "]"}], ",", 
+                RowBox[{"z", "[", "t", "]"}], ",", 
+                RowBox[{"a", "[", "t", "]"}]}], "]"}], "[", 
+              RowBox[{"[", "1", "]"}], "]"}]}], ",", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"z", "'"}], "[", "t", "]"}], "==", 
+             RowBox[{
+              RowBox[{"f", "[", 
+               RowBox[{
+               "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", 
+                "\[Eta]", ",", 
+                RowBox[{"h", "[", "t", "]"}], ",", 
+                RowBox[{"z", "[", "t", "]"}], ",", 
+                RowBox[{"a", "[", "t", "]"}]}], "]"}], "[", 
+              RowBox[{"[", "2", "]"}], "]"}]}], ",", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"a", "'"}], "[", "t", "]"}], "==", 
+             RowBox[{
+              RowBox[{"f", "[", 
+               RowBox[{
+               "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", 
+                "\[Eta]", ",", 
+                RowBox[{"h", "[", "t", "]"}], ",", 
+                RowBox[{"z", "[", "t", "]"}], ",", 
+                RowBox[{"a", "[", "t", "]"}]}], "]"}], "[", 
+              RowBox[{"[", "3", "]"}], "]"}]}], ",", 
+            RowBox[{
+             RowBox[{"h", "[", "0", "]"}], "==", "h0"}], ",", 
+            RowBox[{
+             RowBox[{"z", "[", "0", "]"}], "==", "z0"}], ",", 
+            RowBox[{
+             RowBox[{"a", "[", "0", "]"}], "==", "a0"}]}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"h", ",", "z", ",", "a"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"t", ",", "0", ",", "tmax"}], "}"}], ",", 
+          RowBox[{"MaxStepSize", "->", "0.05"}], ",", 
+          RowBox[{"AccuracyGoal", "->", "10"}], ",", 
+          RowBox[{"PrecisionGoal", "->", "10"}]}], "]"}], "[", 
+        RowBox[{"[", "1", "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+      RowBox[{"Plot", "[", 
+       RowBox[{
+        RowBox[{"Evaluate", "[", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"h", "[", "t", "]"}], ",", 
+            RowBox[{"Max", "[", 
+             RowBox[{"0", ",", 
+              RowBox[{"z", "[", "t", "]"}]}], "]"}], ",", 
+            RowBox[{"a", "[", "t", "]"}]}], "}"}], "/.", " ", "sol"}], "]"}], 
+        ",", 
+        RowBox[{"{", 
+         RowBox[{"t", ",", "0", ",", "tmax"}], "}"}], ",", 
+        RowBox[{"PlotLabels", "->", 
+         RowBox[{"{", 
+          
+          RowBox[{"\"\<Humans (h)\>\"", ",", "\"\<Zombies (z)\>\"", 
+           ",", "\"\<Aliens (a)\>\""}], "}"}]}], ",", 
+        RowBox[{"PlotLegends", "->", 
+         RowBox[{"Placed", "[", 
+          RowBox[{
+           RowBox[{"LineLegend", "[", 
+            RowBox[{"{", 
+             
+             RowBox[{"\"\<Humans\>\"", ",", "\"\<Zombies\>\"", 
+              ",", "\"\<Aliens\>\""}], "}"}], "]"}], ",", "Above"}], "]"}]}], 
+        ",", 
+        RowBox[{"AxesLabel", "->", 
+         RowBox[{"{", 
+          RowBox[{"\"\<Time\>\"", ",", "\"\<Population\>\""}], "}"}]}], ",", 
+        RowBox[{"GridLines", "->", "Automatic"}], ",", 
+        RowBox[{"PlotStyle", "->", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", "Red", ",", "Green"}], "}"}]}], ",", 
+        RowBox[{"PlotRange", "->", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "1.2"}], "}"}]}], ",", 
+        RowBox[{"ImageSize", "->", "Large"}], ",", 
+        RowBox[{"PlotPoints", "->", "150"}], ",", 
+        RowBox[{"MaxRecursion", "->", "5"}], ",", 
+        RowBox[{"Exclusions", "->", "None"}]}], "]"}]}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[Eta]", ",", "1.0", ",", "\"\<\[Eta]  (Human infection rate)\>\""}], 
+      "}"}], ",", "0", ",", "3", ",", "0.05"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[Delta]", ",", "1.2", ",", "\"\<\[Delta]  (Zombie growth rate)\>\""}],
+       "}"}], ",", "0", ",", "3", ",", "0.05"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[CurlyEpsilon]", ",", "2.0", 
+       ",", "\"\<\[CurlyEpsilon]  (Alien conversion rate)\>\""}], "}"}], ",", 
+     "0", ",", "5", ",", "0.05"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[Sigma]", ",", "0.8", 
+       ",", "\"\<\[Sigma]  (Alien logistic growth)\>\""}], "}"}], ",", "0", ",",
+      "3", ",", "0.05"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"h0", ",", "0.9", ",", "\"\<Initial Humans (h\:2080)\>\""}], 
+      "}"}], ",", "0", ",", "1", ",", "0.01"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"z0", ",", "0.1", ",", "\"\<Initial Zombies (z\:2080)\>\""}], 
+      "}"}], ",", "0", ",", "1", ",", "0.01"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"a0", ",", "0.5", ",", "\"\<Initial Aliens (a\:2080)\>\""}], 
+      "}"}], ",", "0", ",", "1", ",", "0.01"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"tmax", ",", "50", ",", "\"\<Time span\>\""}], "}"}], ",", "10",
+      ",", "200", ",", "1"}], "}"}]}], "]"}], "\n"}], "Input",
+ CellChangeTimes->{{3.9743730675183754`*^9, 3.9743730675183754`*^9}, {
+  3.9743733829494877`*^9, 3.9743734040920105`*^9}, {3.9743735286442566`*^9, 
+  3.9743735300632973`*^9}, {3.9744560365703735`*^9, 3.9744560753456974`*^9}},
+ CellLabel->"In[33]:=",ExpressionUUID->"add00f92-c309-214b-bb3d-784d71cc0860"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`a0$$ = 0.5, $CellContext`h0$$ = 
+    0.9, $CellContext`tmax$$ = 50, $CellContext`z0$$ = 
+    0.1, $CellContext`\[Delta]$$ = 1.2, $CellContext`\[CurlyEpsilon]$$ = 
+    2., $CellContext`\[Eta]$$ = 1., $CellContext`\[Sigma]$$ = 0.8, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Eta]$$], 1., "\[Eta]  (Human infection rate)"}, 0, 
+      3, 0.05, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Delta]$$], 1.2, "\[Delta]  (Zombie growth rate)"}, 
+      0, 3, 0.05, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[CurlyEpsilon]$$], 2., 
+       "\[CurlyEpsilon]  (Alien conversion rate)"}, 0, 5, 0.05, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 0.8, 
+       "\[Sigma]  (Alien logistic growth)"}, 0, 3, 0.05, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`h0$$], 0.9, "Initial Humans (h\:2080)"}, 0, 1, 0.01, 
+      ControlType -> Manipulator}, {{
+       Hold[$CellContext`z0$$], 0.1, "Initial Zombies (z\:2080)"}, 0, 1, 0.01,
+       ControlType -> Manipulator}, {{
+       Hold[$CellContext`a0$$], 0.5, "Initial Aliens (a\:2080)"}, 0, 1, 0.01, 
+      ControlType -> Manipulator}, {{
+       Hold[$CellContext`tmax$$], 50, "Time span"}, 10, 200, 1, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    576., {155.5995952413611, 191.4350931784332}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`a0$$ = 0.5, $CellContext`h0$$ = 
+        0.9, $CellContext`tmax$$ = 50, $CellContext`z0$$ = 
+        0.1, $CellContext`\[Delta]$$ = 1.2, $CellContext`\[CurlyEpsilon]$$ = 
+        2., $CellContext`\[Eta]$$ = 1., $CellContext`\[Sigma]$$ = 0.8}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> 
+      Module[{$CellContext`sol$}, $CellContext`sol$ = Part[
+           NDSolve[{Derivative[1][$CellContext`h][$CellContext`t] == Part[
+               $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\
+\[CurlyEpsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+                $CellContext`h[$CellContext`t], 
+                $CellContext`z[$CellContext`t], 
+                $CellContext`a[$CellContext`t]], 1], 
+             Derivative[1][$CellContext`z][$CellContext`t] == Part[
+               $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\
+\[CurlyEpsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+                $CellContext`h[$CellContext`t], 
+                $CellContext`z[$CellContext`t], 
+                $CellContext`a[$CellContext`t]], 2], 
+             Derivative[1][$CellContext`a][$CellContext`t] == Part[
+               $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\
+\[CurlyEpsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+                $CellContext`h[$CellContext`t], 
+                $CellContext`z[$CellContext`t], 
+                $CellContext`a[$CellContext`t]], 3], $CellContext`h[
+              0] == $CellContext`h0$$, $CellContext`z[
+              0] == $CellContext`z0$$, $CellContext`a[
+              0] == $CellContext`a0$$}, {$CellContext`h, $CellContext`z, \
+$CellContext`a}, {$CellContext`t, 0, $CellContext`tmax$$}, MaxStepSize -> 
+            0.05, AccuracyGoal -> 10, PrecisionGoal -> 10], 1]; Plot[
+          Evaluate[
+           ReplaceAll[{
+             $CellContext`h[$CellContext`t], 
+             Max[0, 
+              $CellContext`z[$CellContext`t]], 
+             $CellContext`a[$CellContext`t]}, $CellContext`sol$]], \
+{$CellContext`t, 0, $CellContext`tmax$$}, 
+          PlotLabels -> {"Humans (h)", "Zombies (z)", "Aliens (a)"}, 
+          PlotLegends -> Placed[
+            LineLegend[{"Humans", "Zombies", "Aliens"}], Above], 
+          AxesLabel -> {"Time", "Population"}, GridLines -> Automatic, 
+          PlotStyle -> {Blue, Red, Green}, PlotRange -> {0, 1.2}, ImageSize -> 
+          Large, PlotPoints -> 150, MaxRecursion -> 5, Exclusions -> None]], 
+      "Specifications" :> {{{$CellContext`\[Eta]$$, 1., 
+          "\[Eta]  (Human infection rate)"}, 0, 3, 
+         0.05}, {{$CellContext`\[Delta]$$, 1.2, 
+          "\[Delta]  (Zombie growth rate)"}, 0, 3, 
+         0.05}, {{$CellContext`\[CurlyEpsilon]$$, 2., 
+          "\[CurlyEpsilon]  (Alien conversion rate)"}, 0, 5, 
+         0.05}, {{$CellContext`\[Sigma]$$, 0.8, 
+          "\[Sigma]  (Alien logistic growth)"}, 0, 3, 
+         0.05}, {{$CellContext`h0$$, 0.9, "Initial Humans (h\:2080)"}, 0, 1, 
+         0.01}, {{$CellContext`z0$$, 0.1, "Initial Zombies (z\:2080)"}, 0, 1, 
+         0.01}, {{$CellContext`a0$$, 0.5, "Initial Aliens (a\:2080)"}, 0, 1, 
+         0.01}, {{$CellContext`tmax$$, 50, "Time span"}, 10, 200, 1}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{
+      934.3794332943297, {197.6122173408706, 203.34415076642375`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{3.97437306984424*^9, 3.9743735328929024`*^9, 
+  3.9744560777215843`*^9},
+ CellLabel->"Out[34]=",ExpressionUUID->"877597aa-bea5-5d43-8dc3-a9bb123838c5"]
+}, Open  ]]
+},
+WindowSize->{1141.2, 621.6},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"3ae1040e-0103-1f43-9968-72bf90fbccb4"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 6888, 178, 294, "Input",ExpressionUUID->"add00f92-c309-214b-bb3d-784d71cc0860"],
+Cell[7467, 202, 6037, 108, 437, "Output",ExpressionUUID->"877597aa-bea5-5d43-8dc3-a9bb123838c5"]
+}, Open  ]]
+}
+]
+*)
+

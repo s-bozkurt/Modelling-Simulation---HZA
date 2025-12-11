@@ -1,0 +1,325 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     12743,        317]
+NotebookOptionsPosition[     12144,        299]
+NotebookOutlinePosition[     12559,        315]
+CellTagsIndexPosition[     12516,        312]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"f", "=", 
+   RowBox[{"Function", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",",
+        "h", ",", "z", ",", "a"}], "}"}], ",", "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"h", " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", "h"}], ")"}]}], "-", 
+        RowBox[{"\[Eta]", " ", "h", " ", "z"}], "+", 
+        RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+       "\[IndentingNewLine]", 
+       RowBox[{
+        RowBox[{"\[Delta]", " ", "h", " ", "z"}], "-", 
+        RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+       "\[IndentingNewLine]", 
+       RowBox[{"\[Sigma]", " ", "a", " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", "a"}], ")"}]}]}], "  ", "}"}]}], "]"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"Clear", "[", 
+    RowBox[{
+    "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+     "h", ",", "z", ",", "a"}], "]"}], ";"}], "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"f", "=", 
+    RowBox[{"Function", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",",
+         "h", ",", "z", ",", "a"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"h", " ", 
+          RowBox[{"(", 
+           RowBox[{"1", "-", "h"}], ")"}]}], "-", 
+         RowBox[{"\[Eta]", " ", "h", " ", "z"}], "+", 
+         RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+        RowBox[{
+         RowBox[{"\[Delta]", " ", "h", " ", "z"}], "-", 
+         RowBox[{"\[CurlyEpsilon]", " ", "a", " ", "z"}]}], ",", 
+        RowBox[{"\[Sigma]", " ", "a", " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", "a"}], ")"}]}]}], "}"}]}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]", "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"jMatrix", "=", 
+    RowBox[{"D", "[", 
+     RowBox[{
+      RowBox[{"f", "[", 
+       RowBox[{
+       "\[Delta]", ",", "\[CurlyEpsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",",
+         "h", ",", "z", ",", "a"}], "]"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"{", 
+        RowBox[{"h", ",", "z", ",", "a"}], "}"}], "}"}]}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{"traceJ", "=", 
+   RowBox[{"Tr", "[", "jMatrix", "]"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"detJ", "=", 
+   RowBox[{"Det", "[", "jMatrix", "]"}]}], ";"}], "\n"}], "Input",
+ CellChangeTimes->{{3.974447058446844*^9, 3.974447078146215*^9}, {
+  3.974447191099512*^9, 3.974447234100123*^9}, {3.9744560007684746`*^9, 
+  3.974456001519457*^9}},
+ CellLabel->"In[27]:=",ExpressionUUID->"3deb89d8-363b-4502-94c8-54ac57eeec94"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Manipulate", "[", 
+   RowBox[{
+    RowBox[{"Module", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"tr", ",", "det", ",", "parameterSpace"}], "}"}], ",", 
+      RowBox[{
+       RowBox[{"tr", "=", 
+        RowBox[{"traceJ", "/.", " ", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"h", "->", "1"}], ",", 
+           RowBox[{"z", "->", "0"}], ",", 
+           RowBox[{"a", "->", "1"}], ",", 
+           RowBox[{"\[Delta]", "->", "\[Delta]val"}], ",", 
+           RowBox[{"\[CurlyEpsilon]", "->", "\[CurlyEpsilon]val"}], ",", 
+           RowBox[{"\[Sigma]", "->", "\[Sigma]val"}], ",", 
+           RowBox[{"\[Eta]", "->", "\[Eta]val"}]}], "}"}]}]}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{"det", "=", 
+        RowBox[{"detJ", "/.", " ", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"h", "->", "1"}], ",", 
+           RowBox[{"z", "->", "0"}], ",", 
+           RowBox[{"a", "->", "1"}], ",", 
+           RowBox[{"\[Delta]", "->", "\[Delta]val"}], ",", 
+           RowBox[{"\[CurlyEpsilon]", "->", "\[CurlyEpsilon]val"}], ",", 
+           RowBox[{"\[Sigma]", "->", "\[Sigma]val"}], ",", 
+           RowBox[{"\[Eta]", "->", "\[Eta]val"}]}], "}"}]}]}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{"parameterSpace", "=", 
+        RowBox[{"ParametricPlot", "[", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"d", ",", "0"}], "}"}], ",", 
+            RowBox[{"{", 
+             RowBox[{"0", ",", "t"}], "}"}], ",", 
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{
+               RowBox[{"t", "^", "2"}], "/", "4"}], ",", "t"}], "}"}]}], 
+           "}"}], ",", 
+          RowBox[{"(*", 
+           RowBox[{
+            RowBox[{
+             RowBox[{"use", " ", "parabola", " ", "D"}], "=", 
+             RowBox[{
+              RowBox[{"T", "^", "2"}], "/", "4"}]}], "\:ff0c", 
+            RowBox[{"to", " ", "distingush", " ", 
+             RowBox[{"node", "/", "spiral"}]}]}], "*)"}], 
+          "\[IndentingNewLine]", 
+          RowBox[{"{", 
+           RowBox[{"d", ",", 
+            RowBox[{"-", "10"}], ",", "10"}], "}"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"t", ",", 
+            RowBox[{"-", "10"}], ",", "10"}], "}"}], ",", 
+          "\[IndentingNewLine]", 
+          RowBox[{"PlotRange", "->", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{
+               RowBox[{"-", "10"}], ",", "10"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{
+               RowBox[{"-", "10"}], ",", "10"}], "}"}]}], "}"}]}], ",", 
+          "\[IndentingNewLine]", 
+          RowBox[{"Frame", "->", "True"}], ",", 
+          RowBox[{"FrameLabel", "->", 
+           RowBox[{"{", 
+            RowBox[{"\"\<Determinant\>\"", ",", "\"\<Trace\>\""}], "}"}]}], ",", 
+          RowBox[{"PlotStyle", "->", 
+           RowBox[{"{", 
+            RowBox[{"Gray", ",", "Gray", ",", 
+             RowBox[{"{", 
+              RowBox[{"Gray", ",", "Dashed"}], "}"}]}], "}"}]}]}], 
+         "\[IndentingNewLine]", "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{"Show", "[", 
+        RowBox[{"parameterSpace", ",", "\[IndentingNewLine]", 
+         RowBox[{"ListPlot", "[", 
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{"{", 
+             RowBox[{"det", ",", "tr"}], "}"}], "}"}], ",", 
+           RowBox[{"PlotStyle", "->", 
+            RowBox[{"{", 
+             RowBox[{"Red", ",", 
+              RowBox[{"PointSize", "[", "Large", "]"}]}], "}"}]}]}], "]"}]}], 
+        "]"}]}]}], "]"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Delta]val", ",", "1.", ",", "\"\<\[Delta]\>\""}], "}"}], ",", 
+      RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "\[CurlyEpsilon]val", ",", "0.5", ",", "\"\<\[CurlyEpsilon]\>\""}], 
+       "}"}], ",", 
+      RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Sigma]val", ",", "1.", ",", "\"\<\[Sigma]\>\""}], "}"}], ",", 
+      RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Eta]val", ",", "0.5", ",", "\"\<\[Eta]\>\""}], "}"}], ",", 
+      RowBox[{"-", "5"}], ",", "5"}], "}"}]}], "]"}], "\n"}]], "Input",
+ CellChangeTimes->{{3.9744470829327297`*^9, 3.974447184289913*^9}, {
+  3.9744474199122562`*^9, 
+  3.974447433946608*^9}},ExpressionUUID->"b46d2b29-77c5-4b16-b3d0-\
+b06d94ca3216"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]val$$ = 
+    3.9000000000000004`, $CellContext`\[CurlyEpsilon]val$$ = -1.52, \
+$CellContext`\[Eta]val$$ = -3.28, $CellContext`\[Sigma]val$$ = -1.26, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]val$$], 1., "\[Delta]"}, -5, 5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[CurlyEpsilon]val$$], 0.5, "\[CurlyEpsilon]"}, -5, 
+      5, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Sigma]val$$], 1., "\[Sigma]"}, -5, 5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]val$$], 0.5, "\[Eta]"}, -5, 5, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {174.01934222048146`, 179.75127564603463`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]val$$ = 
+        1., $CellContext`\[CurlyEpsilon]val$$ = 0.5, $CellContext`\[Eta]val$$ = 
+        0.5, $CellContext`\[Sigma]val$$ = 1.}, "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> 
+      Module[{$CellContext`tr$, $CellContext`det$, \
+$CellContext`parameterSpace$}, $CellContext`tr$ = 
+         ReplaceAll[$CellContext`traceJ, {$CellContext`h -> 1, $CellContext`z -> 
+            0, $CellContext`a -> 
+            1, $CellContext`\[Delta] -> $CellContext`\[Delta]val$$, \
+$CellContext`\[CurlyEpsilon] -> $CellContext`\[CurlyEpsilon]val$$, \
+$CellContext`\[Sigma] -> $CellContext`\[Sigma]val$$, $CellContext`\[Eta] -> \
+$CellContext`\[Eta]val$$}]; $CellContext`det$ = 
+         ReplaceAll[$CellContext`detJ, {$CellContext`h -> 1, $CellContext`z -> 
+            0, $CellContext`a -> 
+            1, $CellContext`\[Delta] -> $CellContext`\[Delta]val$$, \
+$CellContext`\[CurlyEpsilon] -> $CellContext`\[CurlyEpsilon]val$$, \
+$CellContext`\[Sigma] -> $CellContext`\[Sigma]val$$, $CellContext`\[Eta] -> \
+$CellContext`\[Eta]val$$}]; $CellContext`parameterSpace$ = 
+         ParametricPlot[{{$CellContext`d, 0}, {
+            0, $CellContext`t}, {$CellContext`t^2/
+             4, $CellContext`t}}, {$CellContext`d, -10, 
+            10}, {$CellContext`t, -10, 10}, 
+           PlotRange -> {{-10, 10}, {-10, 10}}, Frame -> True, 
+           FrameLabel -> {"Determinant", "Trace"}, 
+           PlotStyle -> {Gray, Gray, {Gray, Dashed}}]; 
+        Show[$CellContext`parameterSpace$, 
+          ListPlot[{{$CellContext`det$, $CellContext`tr$}}, PlotStyle -> {Red, 
+             PointSize[Large]}]]], 
+      "Specifications" :> {{{$CellContext`\[Delta]val$$, 1., "\[Delta]"}, -5, 
+         5}, {{$CellContext`\[CurlyEpsilon]val$$, 0.5, "\[CurlyEpsilon]"}, -5,
+          5}, {{$CellContext`\[Sigma]val$$, 1., "\[Sigma]"}, -5, 
+         5}, {{$CellContext`\[Eta]val$$, 0.5, "\[Eta]"}, -5, 5}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {258.2801820642315, 264.01211548978466`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{3.974447096515967*^9},
+ CellLabel->
+  "Out[2009]=",ExpressionUUID->"498d7e74-682d-432f-9ffa-70e13651a3ab"]
+}, Open  ]]
+},
+WindowSize->{808.1999999999999, 640.8},
+WindowMargins->{{115.8, Automatic}, {Automatic, 0}},
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"8fd1b842-ef3f-4b5d-86b5-2bf3e389fc3e"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 2813, 77, 301, "Input",ExpressionUUID->"3deb89d8-363b-4502-94c8-54ac57eeec94"],
+Cell[CellGroupData[{
+Cell[3392, 101, 4702, 120, 313, "Input",ExpressionUUID->"b46d2b29-77c5-4b16-b3d0-b06d94ca3216"],
+Cell[8097, 223, 4031, 73, 539, "Output",ExpressionUUID->"498d7e74-682d-432f-9ffa-70e13651a3ab"]
+}, Open  ]]
+}
+]
+*)
+

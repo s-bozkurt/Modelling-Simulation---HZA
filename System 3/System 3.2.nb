@@ -1,0 +1,1779 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     85403,       1771]
+NotebookOptionsPosition[     82383,       1718]
+NotebookOutlinePosition[     82781,       1734]
+CellTagsIndexPosition[     82738,       1731]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ FormBox["", TraditionalForm]], "Input",
+ CellChangeTimes->{{3.973073470070822*^9, 3.973073471049127*^9}, 
+   3.973073502356885*^9},ExpressionUUID->"1426064d-8e30-4fe4-b708-\
+c227da96f14b"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "LLMFunctions", "llmrstrt", 
+   "\"New updates have been installed. Restart the \
+\\!\\(\\*RowBox[{\\\"\\\\\\\"Wolfram\\\\\\\"\\\"}]\\) system to apply the \
+changes.\"", 2, 347, 84, 17090933232344880943, "Local", 
+   "LLMServices`Defaults`Private`LLMFunctions"},
+  "MessageTemplate2",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.973073470457068*^9},
+ CellLabel->"",ExpressionUUID->"2d7a77d5-2588-4025-ab02-23724314a6ab"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "ChatbookInternal", 
+   "\"An unexpected error occurred. \
+\\!\\(\\*TemplateBox[List[\\\"\\\\\\\"Report this issue \
+\\\\[RightGuillemet]\\\\\\\"\\\", \
+\\\"https://github.com/WolframResearch/Chatbook/issues/new?title=Insert+Title+\
+Here&labels=bug&body=Describe+the+issue+in+detail+here.+Attach+any+relevant+\
+screenshots+or+files.+The+section+below+was+automatically+generated.+Remove+\
+any+information+that+you+do+not+wish+to+include+in+the+report.%0A%0Ahttps%3A%\
+2F%2Fgithub.com%2FWolframResearch%2FChatbook%2Fblob%\
+2F4b98d2b1d95508df7d7e5a505471b2945a7b52d8%2FSource%2FChatbook%2FChatModes%\
+2FUI.wl%23L2105-L2121%0A%0A%3Cdetails%3E%0A%3Csummary%3EDebug+Data%3C%\
+2Fsummary%3E%0A%0A%7C+Property+%7C+Value+%7C%0A%7C+---+%7C+---+%7C%0A%7C+Name+\
+%7C+%60%60%22Wolfram%2FChatbook%22%60%60+%7C%0A%7C+Version+%7C+%60%60%222.3.\
+39%22%60%60+%7C%0A%7C+ReleaseID+%7C+%60%60%\
+224b98d2b1d95508df7d7e5a505471b2945a7b52d8%22%60%60+%7C%0A%7C+\
+EvaluationEnvironment+%7C+%60%60%22Session%22%60%60+%7C%0A%7C+FrontEndVersion+\
+%7C+%60%60%22Desktop%3A+14.3+for+Mac+OS+X+ARM+%2864-bit%29+%28July+8%2C+2025%\
+29%22%60%60+%7C%0A%7C+KernelVersion+%7C+%60%60%2214.3.0+for+Mac+OS+X+ARM+%\
+2864-bit%29+%28July+8%2C+2025%29%22%60%60+%7C%0A%7C+SystemID+%7C+%60%60%\
+22MacOSX-ARM64%22%60%60+%7C%0A%7C+Notebooks+%7C+%60%60True%60%60+%7C%0A%7C+\
+DynamicEvaluation+%7C+%60%60True%60%60+%7C%0A%7C+SynchronousEvaluation+%7C+%\
+60%60False%60%60+%7C%0A%7C+TaskEvaluation+%7C+%60%60False%60%60+%7C%0A%0A%23%\
+23+Settings%0A%0A%7C+Property+%7C+Value+%7C%0A%7C+---+%7C+---+%7C%0A%7C+\
+InheritanceTest+%7C+%60%60True%60%60+%7C%0A%7C+StyleSheetVersion+%7C+%60%60%\
+222.3.37.3959065236%22%60%60+%7C%0A%0A%23%23+Failure+Data%0A%0A%60%60%60%0A%\
+3C%7C%0A++%22Evaluation%22+%3A%3E+Wolfram%60Chatbook%60Common%\
+60withWorkspaceGlobalProgress%5BNotebookObject%5B%22e6cfa991-aa87-4073-8986-\
+8ac50d311945%22%2C+%22f3105c29-0e75-44bd-9819-cac146e5a90c%22%5D%2C+Wolfram%\
+60Chatbook%60ChatState%60Private%60withChatEvaluationCell%5BCellObject%5B%\
+22c9a6d9be-92e4-4a47-a1bd-d73773424d83%22%2C+%22e9ad861f-dfb5-405c-b325-\
+48879847a4e7%22%5D%2C+Wolfram%60Chatbook%60Common%60setServiceCaller%5BBlock%\
+5B%7BWolfram%60Chatbook%60%24AutomaticAssistance+%3D+False%2C+Wolfram%\
+60Chatbook%60Actions%60Private%60%24aborted+%3D+False%7D%2C+Wolfram%\
+60Chatbook%60Common%60%24lastCellObject+%3D+None%3B+Wolfram...%2C%0A++%\
+22Information%22+-%3E+%22Attached%40%40Source%2FChatbook%2FChatModes%2FUI.wl%\
+3A2105%2C20-2121%2C10%22%2C%0A++%22ConfirmationType%22+-%3E+%22ConfirmMatch%\
+22%2C%0A++%22Expression%22+%3A%3E+%24Failed%2C%0A++%22Pattern%22+-%3E+_\
+CellObject%2C%0A++%22Stack%22+%3A%3E+Wolfram%60Chatbook%60Common%60Private%60%\
+24stack%24687230%2C%0A++%22Failure%22+-%3E+Failure%5B%22ConfirmationFailed%22%\
+2C+%3C%7C%22MessageTemplate%22+-%3E+%22Attached%40%40Source%2FChatbook%\
+2FChatModes%2FUI.wl%3A2105%2C20-2121%2C10%22%2C+%22MessageParameters%22+-%3E+%\
+7B%7D%2C+%22ConfirmationType%22+-%3E+%22ConfirmMatch%22%2C+%22Expression%22+%\
+3A%3E+%24Failed%2C+%22Information%22+-%3E+%22Attached%40%40Source%2FChatbook%\
+2FChatModes%2FUI.wl%3A2105%2C20-2121%2C10%22%2C+%22Pattern%22+-%3E+_\
+CellObject%7C%3E%5D%2C%0A++%22Arguments%22+-%3E+%7B%7D%0A%7C%3E%0A%60%60%60%\
+0A%0A%0A%23%23+Stack+Data%0A%60%60%60%0AtrimURL%0AthrowFailure%\
+0AwithChatState%0AcatchTop%0A%60%60%60%0A%0A%3C%2Fdetails%3E\\\"], \
+\\\"HyperlinkURL\\\"]\\)\"", 2, 347, 85, 17090933232344880943, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.9730734871189547`*^9},
+ CellLabel->"",ExpressionUUID->"b5514c8a-f7fb-4e34-b89a-3e33b2040839"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"Clear", "[", 
+   RowBox[{
+   "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h", ",",
+     "z", ",", "a"}], "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"f", "=", 
+   RowBox[{"Function", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h",
+        ",", "z", ",", "a"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"h", " ", 
+         RowBox[{"(", 
+          RowBox[{"1", "-", "h"}], ")"}]}], "-", 
+        RowBox[{"\[Eta]", " ", "h", " ", "z"}], "+", 
+        RowBox[{"\[Epsilon]", " ", "a", " ", "z"}]}], ",", 
+       RowBox[{
+        RowBox[{"\[Delta]", " ", "h", " ", "z"}], "-", 
+        RowBox[{"\[Epsilon]", " ", "a", " ", "z"}]}], ",", 
+       RowBox[{"\[Sigma]", " ", "a", " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", "a"}], ")"}]}]}], "}"}]}], "]"}]}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{"Manipulate", "[", "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"StreamPlot", "[", 
+    RowBox[{
+     RowBox[{"Most", "@", 
+      RowBox[{"f", "[", 
+       RowBox[{
+       "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+        "h", ",", "z", ",", "1"}], "]"}]}], ",", 
+     RowBox[{"{", 
+      RowBox[{"h", ",", 
+       RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"z", ",", 
+       RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", 
+     RowBox[{"FrameLabel", "->", 
+      RowBox[{"{", 
+       RowBox[{"\"\<Scale Humans-h\>\"", ",", 
+        " ", "\"\<Scale Zombies-z\>\""}], "}"}]}], ",", "\[IndentingNewLine]", 
+     RowBox[{"GridLines", "->", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", "0", "}"}], ",", 
+        RowBox[{"{", "0", "}"}]}], "}"}]}], ",", 
+     RowBox[{"GridLinesStyle", "->", 
+      RowBox[{"Directive", "[", 
+       RowBox[{"{", 
+        RowBox[{"Thick", ",", " ", "Black"}], "}"}], "]"}]}], ",", 
+     RowBox[{"Epilog", "->", 
+      RowBox[{"{", 
+       RowBox[{"Red", ",", 
+        RowBox[{"PointSize", "[", "0.02", "]"}], ",", 
+        RowBox[{"Point", "[", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "0"}], "}"}], "]"}]}], "}"}]}]}], "]"}], ",", 
+   "\[IndentingNewLine]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\[Delta]", ",", "0.6"}], "}"}], ",", 
+     RowBox[{"-", "50"}], ",", "50"}], "}"}], ",", "\[IndentingNewLine]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\[Epsilon]", ",", "0.5"}], "}"}], ",", "0", ",", "50"}], "}"}],
+    ",", "\[IndentingNewLine]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\[Sigma]", ",", "0.4"}], "}"}], ",", "0", ",", "50"}], "}"}], ",",
+    "\[IndentingNewLine]", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"\[Eta]", ",", "0.4"}], "}"}], ",", "0", ",", "50"}], "}"}]}], 
+  "\[IndentingNewLine]", "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"Clear", "[", 
+    RowBox[{
+    "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h", ",",
+      "z", ",", "a"}], "]"}], ";"}], "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Manipulate", "[", "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"StreamPlot", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"f", "[", 
+          RowBox[{
+          "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+           "h", ",", "0", ",", "a"}], "]"}], "[", 
+         RowBox[{"[", "1", "]"}], "]"}], ",", 
+        RowBox[{
+         RowBox[{"f", "[", 
+          RowBox[{
+          "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+           "h", ",", "0", ",", "a"}], "]"}], "[", 
+         RowBox[{"[", "3", "]"}], "]"}]}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"h", ",", 
+        RowBox[{"-", "1"}], ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"a", ",", 
+        RowBox[{"-", "1"}], ",", "2"}], "}"}], ",", 
+      RowBox[{"StreamPoints", "->", "Fine"}], ",", 
+      RowBox[{"FrameLabel", "->", 
+       RowBox[{"{", 
+        RowBox[{"\"\<Scale Humans-h\>\"", ",", 
+         " ", "\"\<Scale Aliens-a\>\""}], "}"}]}], ",", "\[IndentingNewLine]", 
+      RowBox[{"GridLines", "->", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"{", "0", "}"}], ",", 
+         RowBox[{"{", "0", "}"}]}], "}"}]}], ",", 
+      RowBox[{"GridLinesStyle", "->", 
+       RowBox[{"Directive", "[", 
+        RowBox[{"{", 
+         RowBox[{"Thick", ",", " ", "Black"}], "}"}], "]"}]}], ",", 
+      RowBox[{"Epilog", "->", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"PointSize", "[", "0.04", "]"}], ",", 
+           RowBox[{"(*", 
+            RowBox[{"Point", "[", 
+             RowBox[{"{", 
+              RowBox[{
+               RowBox[{"1", "/", "p"}], ",", "0"}], "}"}], "]"}], "*)"}], ",", 
+           RowBox[{"Point", "[", 
+            RowBox[{"{", 
+             RowBox[{"0", ",", "1"}], "}"}], "]"}]}], "}"}], ",", " ", 
+         "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"PointSize", "[", "0.04", "]"}], ",", 
+           RowBox[{"Point", "[", 
+            RowBox[{"{", 
+             RowBox[{"0", ",", "1"}], "}"}], "]"}]}], "}"}]}], "}"}]}]}], 
+     "]"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Delta]", ",", "10"}], "}"}], ",", 
+      RowBox[{"-", "50"}], ",", "50"}], "}"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Epsilon]", ",", "1"}], "}"}], ",", "0", ",", "50"}], "}"}], 
+    ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Sigma]", ",", "1"}], "}"}], ",", "0", ",", "50"}], "}"}], ",",
+     "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Eta]", ",", "40"}], "}"}], ",", "0", ",", "50"}], "}"}]}], 
+   "\[IndentingNewLine]", "]"}], "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Clear", "[", 
+   RowBox[{
+   "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h", ",",
+     "z", ",", "a"}], "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Manipulate", "[", "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"StreamPlot", "[", 
+     RowBox[{
+      RowBox[{"Rest", "@", 
+       RowBox[{"f", "[", 
+        RowBox[{
+        "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+         "0", ",", "z", ",", "a"}], "]"}]}], ",", 
+      RowBox[{"{", 
+       RowBox[{"z", ",", 
+        RowBox[{"-", "1"}], ",", "1.5"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"a", ",", 
+        RowBox[{"-", "1"}], ",", "1.5"}], "}"}], ",", 
+      RowBox[{"FrameLabel", "->", 
+       RowBox[{"{", 
+        RowBox[{"\"\<Scale Zombies-z\>\"", ",", 
+         " ", "\"\<Scale Aliens-a\>\""}], "}"}]}], ",", "\[IndentingNewLine]", 
+      RowBox[{"GridLines", "->", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"{", "0", "}"}], ",", 
+         RowBox[{"{", "0", "}"}]}], "}"}]}], ",", 
+      RowBox[{"GridLinesStyle", "->", 
+       RowBox[{"Directive", "[", 
+        RowBox[{"{", 
+         RowBox[{"Thick", ",", " ", "Black"}], "}"}], "]"}]}], ",", " ", 
+      RowBox[{"Epilog", "->", 
+       RowBox[{"{", "\[IndentingNewLine]", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"PointSize", "[", "0.02", "]"}], ",", 
+           RowBox[{"Point", "[", 
+            RowBox[{"{", 
+             RowBox[{"0", ",", "1"}], "}"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"Point", "[", 
+            RowBox[{"{", 
+             RowBox[{"1", ",", "0"}], "}"}], "]"}]}], "}"}]}], "}"}]}]}], 
+     "]"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Delta]", ",", "10"}], "}"}], ",", 
+      RowBox[{"-", "50"}], ",", "50"}], "}"}], ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Epsilon]", ",", "1"}], "}"}], ",", "0", ",", "50"}], "}"}], 
+    ",", "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Sigma]", ",", "1"}], "}"}], ",", "0", ",", "50"}], "}"}], ",",
+     "\[IndentingNewLine]", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"\[Eta]", ",", "40"}], "}"}], ",", "0", ",", "50"}], "}"}]}], 
+   "\[IndentingNewLine]", "]"}], "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{"finding", " ", "fixed", " ", "point"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{"Solve", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"f", "[", 
+     RowBox[{
+     "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h", 
+      ",", "z", ",", "a"}], "]"}], "==", "0"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"h", ",", "z", ",", "a"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.973074257992762*^9, 3.973074462205372*^9}, {
+   3.973074495149251*^9, 3.97307451081548*^9}, {3.973074541639134*^9, 
+   3.973074580604054*^9}, {3.973074617701756*^9, 3.973074698762022*^9}, {
+   3.9730747554310083`*^9, 3.973074767450053*^9}, {3.973074807458765*^9, 
+   3.9730748546728*^9}, {3.973074920425825*^9, 3.973074934464513*^9}, {
+   3.973075058421584*^9, 3.9730750589679737`*^9}, {3.97307514453087*^9, 
+   3.9730751458561363`*^9}, {3.9730751911794653`*^9, 3.973075217671167*^9}, {
+   3.973075607327259*^9, 3.973075743163961*^9}, 3.973075881594674*^9, {
+   3.973075915951145*^9, 3.973075970782831*^9}, 3.9730760015965137`*^9, {
+   3.9730760396230383`*^9, 3.973076045709362*^9}, {3.9730760862560453`*^9, 
+   3.9730761926159277`*^9}, {3.97307622457655*^9, 3.973076239200528*^9}, {
+   3.973076280470107*^9, 3.973076312056966*^9}, {3.973077475595746*^9, 
+   3.97307747821321*^9}, {3.973077680467065*^9, 3.973077680579997*^9}, {
+   3.973078862620803*^9, 3.973078891414983*^9}, 3.9730789372902*^9, {
+   3.973078978207407*^9, 3.97307899050522*^9}, {3.9730791341223907`*^9, 
+   3.973079165545987*^9}, {3.9730792272777042`*^9, 3.973079227890049*^9}, {
+   3.97307926547569*^9, 3.973079268033036*^9}, {3.9730793175617247`*^9, 
+   3.973079319924157*^9}, {3.973079425374337*^9, 3.973079428071313*^9}, {
+   3.973080692181134*^9, 3.973080715829053*^9}, {3.9730807676158323`*^9, 
+   3.973080787376628*^9}, {3.9730808248306503`*^9, 3.97308083239893*^9}, {
+   3.973082869676157*^9, 3.97308293706524*^9}, {3.973083215914715*^9, 
+   3.97308321897346*^9}, {3.973083339613904*^9, 3.973083371517274*^9}, {
+   3.973344170328631*^9, 3.973344170394719*^9}, {3.9733442118752413`*^9, 
+   3.973344217096068*^9}, {3.97334441824091*^9, 3.973344433337598*^9}, {
+   3.973344798053055*^9, 3.973344820070492*^9}, 3.973344976507079*^9, 
+   3.973345429233986*^9, {3.9733461050261297`*^9, 3.97334610785078*^9}, {
+   3.9733515916281357`*^9, 3.97335164396776*^9}, {3.97335171576396*^9, 
+   3.973351766941175*^9}, {3.973411609168518*^9, 3.9734116456873627`*^9}, 
+   3.973412078544653*^9, {3.97341232121465*^9, 3.973412409466457*^9}, {
+   3.973413291994113*^9, 3.973413338595339*^9}, {3.973413487704788*^9, 
+   3.973413588931838*^9}, {3.973413659596918*^9, 3.973413670929899*^9}, {
+   3.973413804604871*^9, 3.973413942834778*^9}, {3.973415201916472*^9, 
+   3.973415262308248*^9}, {3.973415337924137*^9, 3.97341537205884*^9}, {
+   3.97341588660592*^9, 3.9734158959399843`*^9}, {3.973594518119306*^9, 
+   3.973594550103012*^9}, {3.973595265389913*^9, 3.973595269493445*^9}, {
+   3.973595304764134*^9, 3.9735953089704523`*^9}, {3.9735954647488213`*^9, 
+   3.973595485772317*^9}, 3.973595549140192*^9, 3.973595596002112*^9, {
+   3.973595638574959*^9, 3.9735956399452477`*^9}, {3.973598506130821*^9, 
+   3.9735985315531263`*^9}, {3.973651919525391*^9, 3.973651920144404*^9}, {
+   3.973651994623598*^9, 3.9736520279945927`*^9}, {3.9736520902959833`*^9, 
+   3.973652128982429*^9}, {3.973652199651223*^9, 3.973652212565948*^9}, {
+   3.973652252434289*^9, 3.973652382125393*^9}, {3.9736524461264*^9, 
+   3.973652448046865*^9}, {3.973653116268486*^9, 3.973653207779542*^9}, {
+   3.9736826088009377`*^9, 3.97368264056211*^9}, {3.973682697973761*^9, 
+   3.973682797958754*^9}, {3.9736828282474337`*^9, 3.973682876384632*^9}, {
+   3.973682922048551*^9, 3.973682987315215*^9}, {3.973683632026493*^9, 
+   3.973683655825796*^9}, {3.97368486831499*^9, 3.973684950170013*^9}, {
+   3.973685101313569*^9, 3.973685103757002*^9}, {3.9736851715182877`*^9, 
+   3.973685248479665*^9}, {3.973685629554873*^9, 3.973685630732627*^9}, {
+   3.973685791981365*^9, 3.97368581039133*^9}, {3.973688819137802*^9, 
+   3.973688859239738*^9}, {3.973688890182765*^9, 3.9736888903341427`*^9}, {
+   3.974425120446886*^9, 3.974425145455636*^9}, {3.974425259692251*^9, 
+   3.974425263223126*^9}, {3.9744253932706327`*^9, 3.9744253959818296`*^9}, {
+   3.9744302107243443`*^9, 3.974430227454856*^9}, {3.974447794105276*^9, 
+   3.974447896779393*^9}, {3.97445609399395*^9, 3.974456118104435*^9}},
+ CellLabel->"In[35]:=",ExpressionUUID->"fd23bbda-7991-47a3-8b84-9dc787ce8c54"],
+
+Cell[BoxData[
+ RowBox[{"Function", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+    "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", "h", ",",
+      "z", ",", "a"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"h", " ", 
+       RowBox[{"(", 
+        RowBox[{"1", "-", "h"}], ")"}]}], "-", 
+      RowBox[{"\[Eta]", " ", "h", " ", "z"}], "+", 
+      RowBox[{"\[Epsilon]", " ", "a", " ", "z"}]}], ",", 
+     RowBox[{
+      RowBox[{"\[Delta]", " ", "h", " ", "z"}], "-", 
+      RowBox[{"\[Epsilon]", " ", "a", " ", "z"}]}], ",", 
+     RowBox[{"\[Sigma]", " ", "a", " ", 
+      RowBox[{"(", 
+       RowBox[{"1", "-", "a"}], ")"}]}]}], "}"}]}], "]"}]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430278157425*^9, 3.9744561244967747`*^9},
+ CellLabel->"Out[36]=",ExpressionUUID->"6a245f95-80da-4341-a528-1a584a0e18d6"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 
+    0.6, $CellContext`\[Epsilon]$$ = 0.5, $CellContext`\[Eta]$$ = 
+    0.4, $CellContext`\[Sigma]$$ = 0.4, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 0.6}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 0.5}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 0.4}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 0.4}, 0, 50, ControlType -> Manipulator}},
+     Typeset`size$$ = {360., {172.61797488993034`, 178.3499083154835}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 
+        0.6, $CellContext`\[Epsilon]$$ = 0.5, $CellContext`\[Eta]$$ = 
+        0.4, $CellContext`\[Sigma]$$ = 0.4}, "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        Most[
+         $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, $CellContext`h, \
+$CellContext`z, 1]], {$CellContext`h, -1, 1}, {$CellContext`z, -1, 1}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Zombies-z"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {Red, 
+          PointSize[0.02], 
+          Point[{0, 0}]}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 0.6}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 0.5}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 0.4}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 0.4}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {256.8788147336804, 262.61074815923354`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430278157425*^9, 3.9744561247940483`*^9},
+ CellLabel->"Out[37]=",ExpressionUUID->"5d42de79-ec21-d142-8147-7bb1614fd318"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ =
+     1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993037`, 178.34990831548353`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[{
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, $CellContext`h, 
+           0, $CellContext`a], 1], 
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, $CellContext`h, 
+           0, $CellContext`a], 3]}, {$CellContext`h, -1, 
+         2}, {$CellContext`a, -1, 2}, StreamPoints -> Fine, 
+        FrameLabel -> {"Scale Humans-h", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Blue, 
+           PointSize[0.04], Null, 
+           Point[{0, 1}]}, {Red, 
+           PointSize[0.04], 
+           Point[{0, 1}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {256.8788147336804, 262.61074815923354`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430278157425*^9, 3.9744561251669025`*^9},
+ CellLabel->"Out[39]=",ExpressionUUID->"dafe3916-86db-9943-8920-2952ec858681"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ =
+     1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993034`, 178.3499083154835}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        Rest[
+         $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+          0, $CellContext`z, $CellContext`a]], {$CellContext`z, -1, 
+         1.5}, {$CellContext`a, -1, 1.5}, 
+        FrameLabel -> {"Scale Zombies-z", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Red, 
+           PointSize[0.02], 
+           Point[{0, 1}]}, {Blue, 
+           Point[{1, 0}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {256.8788147336804, 262.61074815923354`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430278157425*^9, 3.974456125868248*^9},
+ CellLabel->"Out[41]=",ExpressionUUID->"c5491c81-825c-cf45-8d85-05a02e0813c6"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Solve", "svars", 
+   "\"Equations may not give solutions for all \\\"solve\\\" variables.\"", 2,
+    42, 2, 24629256273670205957, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{3.974456126309473*^9},
+ CellLabel->
+  "During evaluation of \
+In[35]:=",ExpressionUUID->"b9837ec4-be01-ab4a-84ec-bcbf5e51d517"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "0"}], ",", 
+     RowBox[{"a", "\[Rule]", "0"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "0"}], ",", 
+     RowBox[{"z", "\[Rule]", "0"}], ",", 
+     RowBox[{"a", "\[Rule]", "0"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "0"}], ",", 
+     RowBox[{"z", "\[Rule]", "0"}], ",", 
+     RowBox[{"a", "\[Rule]", "1"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "1"}], ",", 
+     RowBox[{"z", "\[Rule]", "0"}], ",", 
+     RowBox[{"a", "\[Rule]", "0"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "1"}], ",", 
+     RowBox[{"z", "\[Rule]", "0"}], ",", 
+     RowBox[{"a", "\[Rule]", "1"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", 
+      FractionBox["\[Epsilon]", "\[Delta]"]}], ",", 
+     RowBox[{"z", "\[Rule]", 
+      FractionBox[
+       RowBox[{
+        RowBox[{"-", "\[Delta]"}], "+", "\[Epsilon]"}], 
+       RowBox[{"\[Delta]", " ", 
+        RowBox[{"(", 
+         RowBox[{"\[Delta]", "-", "\[Eta]"}], ")"}]}]]}], ",", 
+     RowBox[{"a", "\[Rule]", "1"}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430278157425*^9, 3.9744561263258114`*^9},
+ CellLabel->"Out[42]=",ExpressionUUID->"6b8b884d-27a3-8a46-9073-c0beb11dc6fb"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ =
+     1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993034`, 178.3499083154835}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        Rest[
+         $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+          0, $CellContext`z, $CellContext`a]], {$CellContext`z, -1, 
+         1.5}, {$CellContext`a, -1, 1.5}, 
+        FrameLabel -> {"Scale Zombies-z", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Red, 
+           PointSize[0.02], 
+           Point[{0, 1}]}, {Blue, 
+           Point[{1, 0}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {256.8788147336804, 262.61074815923354`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Input",
+ CellChangeTimes->{3.9744511083599052`*^9},
+ CellLabel->
+  "In[2016]:=",ExpressionUUID->"95912ef5-a921-4bab-ac04-f1aba1ae3a83"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ =
+     1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993034`, 178.3499083154835}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Sigma]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        Rest[
+         $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Epsilon]$$, \
+$CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, 
+          0, $CellContext`z, $CellContext`a]], {$CellContext`z, -1, 
+         1.5}, {$CellContext`a, -1, 1.5}, 
+        FrameLabel -> {"Scale Zombies-z", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Red, 
+           PointSize[0.02], 
+           Point[{0, 1}]}, {Blue, 
+           Point[{1, 0}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {256.8788147336804, 262.61074815923354`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.973685295438613*^9, 3.973685633672234*^9, {3.9736857960737123`*^9, 
+   3.973685811924466*^9}, 3.973688949147942*^9, {3.974425123482794*^9, 
+   3.9744251462645683`*^9}, 3.974425265191655*^9, 3.974425397316237*^9, 
+   3.974430279112804*^9, 3.974451110872053*^9},
+ CellLabel->
+  "Out[2016]=",ExpressionUUID->"3e2286b0-e907-4cad-bdb0-7c1e80ea7828"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 
+    44.900000000000006`, $CellContext`\[Epsilon]$$ = 
+    1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Kappa]$$ = 
+    10, $CellContext`\[Sigma]$$ = 1, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Kappa]$$], 10}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993037`, 178.34990831548353`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 10, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Kappa]$$ = 
+        10, $CellContext`\[Sigma]$$ = 1}, "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[{
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Kappa]$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, \
+$CellContext`h, 0, $CellContext`a], 1], 
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Kappa]$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, \
+$CellContext`h, 0, $CellContext`a], 3]}, {$CellContext`h, -1, 
+         2}, {$CellContext`a, -1, 2}, StreamPoints -> Fine, 
+        FrameLabel -> {"Scale Humans-h", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Blue, 
+           PointSize[0.04], Null, 
+           Point[{0, 1}]}, {Red, 
+           PointSize[0.04], 
+           Point[{0, 1}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, 0, 
+         50}, {{$CellContext`\[Kappa]$$, 10}, 0, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {270.6788147336804, 276.41074815923355`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Input",
+ CellChangeTimes->{3.9736855979238663`*^9},
+ CellLabel->
+  "In[1068]:=",ExpressionUUID->"23913cd2-e449-4a81-a5f4-27607feff62a"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Delta]$$ = 
+    44.900000000000006`, $CellContext`\[Epsilon]$$ = 
+    1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Kappa]$$ = 
+    10, $CellContext`\[Sigma]$$ = 1, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 44.900000000000006`}, 0, 50, 
+      ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Kappa]$$], 10}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Eta]$$], 40}, 0, 50, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {360., {172.61797488993037`, 178.34990831548353`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Delta]$$ = 
+        44.900000000000006`, $CellContext`\[Epsilon]$$ = 
+        1, $CellContext`\[Eta]$$ = 40, $CellContext`\[Kappa]$$ = 
+        10, $CellContext`\[Sigma]$$ = 1}, "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[{
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Kappa]$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, \
+$CellContext`h, 0, $CellContext`a], 1], 
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`\[Kappa]$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`\[Eta]$$, \
+$CellContext`h, 0, $CellContext`a], 3]}, {$CellContext`h, -1, 
+         2}, {$CellContext`a, -1, 2}, StreamPoints -> Fine, 
+        FrameLabel -> {"Scale Humans-h", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}], 
+        Epilog -> {{Blue, 
+           PointSize[0.04], Null, 
+           Point[{0, 1}]}, {Red, 
+           PointSize[0.04], 
+           Point[{0, 1}]}}], 
+      "Specifications" :> {{{$CellContext`\[Delta]$$, 44.900000000000006`}, 0,
+          50}, {{$CellContext`\[Kappa]$$, 10}, 0, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         50}, {{$CellContext`\[Sigma]$$, 1}, 0, 
+         50}, {{$CellContext`\[Eta]$$, 40}, 0, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {270.6788147336804, 276.41074815923355`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973344978127195*^9, 3.973345438634737*^9, 3.973346110252016*^9, {
+   3.973351598324154*^9, 3.973351645406486*^9}, {3.9733517203302526`*^9, 
+   3.9733517685177107`*^9}, 3.973411635855228*^9, 3.97341328532761*^9, 
+   3.973413340560802*^9, 3.9734135076025763`*^9, 3.973413539231738*^9, 
+   3.9734135928927813`*^9, 3.9734136744562407`*^9, 3.9734138245738487`*^9, {
+   3.973413878972074*^9, 3.9734139443298063`*^9}, 3.973415215337965*^9, 
+   3.973415264495502*^9, 3.973415342989812*^9, 3.973415373500709*^9, {
+   3.973415890067011*^9, 3.973415897662257*^9}, 3.973594551971898*^9, 
+   3.973595310093547*^9, 3.973595489492494*^9, 3.973595550937394*^9, 
+   3.973595598165145*^9, 3.973595642157139*^9, 3.9735985390071163`*^9, 
+   3.9736521328617487`*^9, {3.97365222893119*^9, 3.973652265258515*^9}, {
+   3.973652299939159*^9, 3.9736523490003853`*^9}, 3.9736523848324327`*^9, 
+   3.973652449307507*^9, 3.973653123533635*^9, {3.973653162826704*^9, 
+   3.9736532094203463`*^9}, 3.973683015527844*^9, {3.973683634062471*^9, 
+   3.973683656970874*^9}, 3.973684959891605*^9, 3.97368510675595*^9, 
+   3.9736852968413477`*^9, 3.973685598858186*^9},
+ CellLabel->
+  "Out[1068]=",ExpressionUUID->"fa7ca656-113a-4fa8-9045-975e1f9b9cfa"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+   "finding", " ", "jacobians", " ", "of", " ", "each", " ", "points"}], 
+   "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"J", "=", 
+    RowBox[{"D", "[", 
+     RowBox[{
+      RowBox[{"f", "[", 
+       RowBox[{
+       "\[Delta]", ",", "\[Epsilon]", ",", "\[Sigma]", ",", "\[Eta]", ",", 
+        "h", ",", "z", ",", "a"}], "]"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"{", 
+        RowBox[{"h", ",", "z", ",", "a"}], "}"}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"J1", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", "0"}], ",", 
+        RowBox[{"a", "\[Rule]", "0"}]}], "}"}]}]}], ";"}], "\n", 
+   RowBox[{
+    RowBox[{"J2", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", "0"}], ",", 
+        RowBox[{"z", "\[Rule]", "0"}], ",", 
+        RowBox[{"a", "\[Rule]", "0"}]}], "}"}]}]}], ";"}], "\n", 
+   RowBox[{
+    RowBox[{"J3", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", "0"}], ",", 
+        RowBox[{"z", "\[Rule]", "0"}], ",", 
+        RowBox[{"a", "\[Rule]", "1"}]}], "}"}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"J4", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", "1"}], ",", 
+        RowBox[{"z", "\[Rule]", "0"}], ",", 
+        RowBox[{"a", "\[Rule]", "0"}]}], "}"}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"J5", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", "1"}], ",", 
+        RowBox[{"z", "\[Rule]", "0"}], ",", 
+        RowBox[{"a", "\[Rule]", "1"}]}], "}"}]}]}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"J6", "=", 
+     RowBox[{"J", "/.", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "\[Rule]", 
+         FractionBox["\[Epsilon]", "\[Delta]"]}], ",", 
+        RowBox[{"z", "\[Rule]", 
+         FractionBox[
+          RowBox[{
+           RowBox[{"-", "\[Delta]"}], "+", "\[Epsilon]"}], 
+          RowBox[{"\[Delta]", " ", 
+           RowBox[{"(", 
+            RowBox[{"\[Delta]", "-", "\[Eta]"}], ")"}]}]]}], ",", 
+        RowBox[{"a", "\[Rule]", "1"}]}], "}"}]}]}], ";"}], 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{"finding", " ", "eigenvalues"}], "*)"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J1", "]"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J2", "]"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J3", "]"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J4", "]"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J5", "]"}], "\[IndentingNewLine]", 
+   RowBox[{"Eigenvalues", "[", "J6", "]"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]"}]}]], "Input",
+ CellChangeTimes->{{3.9733447803280888`*^9, 3.9733448409423*^9}, {
+   3.973344942995542*^9, 3.97334504209704*^9}, {3.97334515521817*^9, 
+   3.973345174963603*^9}, {3.9733453894363613`*^9, 3.973345415303834*^9}, {
+   3.973345455860077*^9, 3.973345545578855*^9}, {3.97334559869452*^9, 
+   3.97334571403907*^9}, {3.973345853358121*^9, 3.973345865691371*^9}, {
+   3.9733460068990498`*^9, 3.973346010003599*^9}, 3.973346062748671*^9, 
+   3.973347333320365*^9, 3.973347484825448*^9, 3.973415008629518*^9, {
+   3.973683069065261*^9, 3.973683116702858*^9}, {3.973685063185835*^9, 
+   3.9736850638010674`*^9}, {3.9736856173930893`*^9, 3.973685619006118*^9}, {
+   3.9736856817174673`*^9, 3.973685709931587*^9}, {3.973688974809058*^9, 
+   3.9736890431539516`*^9}, {3.9744246076967154`*^9, 3.974424608263653*^9}, 
+   3.974424651664667*^9, {3.9744246909701653`*^9, 3.974424693934018*^9}, {
+   3.974445574627729*^9, 3.974445577477347*^9}, {3.974447904689396*^9, 
+   3.974447948138691*^9}},ExpressionUUID->"8ba2e1c6-728d-4d25-bb95-\
+0c466852b9a2"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"1", "-", "z", "-", 
+      RowBox[{"2", " ", "h", " ", "\[Epsilon]"}], "-", 
+      RowBox[{"a", " ", "\[Sigma]"}]}], ",", 
+     RowBox[{"-", "h"}], ",", 
+     RowBox[{
+      RowBox[{"-", "h"}], " ", "\[Sigma]"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"z", " ", "\[Delta]"}], ",", 
+     RowBox[{
+      RowBox[{"h", " ", "\[Delta]"}], "-", 
+      RowBox[{"a", " ", "\[Sigma]"}]}], ",", 
+     RowBox[{
+      RowBox[{"-", "z"}], " ", "\[Sigma]"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "0", ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "a"}], ")"}], " ", "\[Eta]"}], "-", 
+      RowBox[{"a", " ", "\[Eta]"}]}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.974424653675433*^9},
+ CellLabel->
+  "Out[1720]=",ExpressionUUID->"7e5a5fd8-3188-4074-8cca-a526503387ab"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", 
+   RowBox[{"1", "-", "z"}], ",", "\[Eta]"}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.974424653677939*^9},
+ CellLabel->
+  "Out[1727]=",ExpressionUUID->"794293cf-9a5d-4b06-8087-f0286239ed48"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"1", ",", "0", ",", "\[Eta]"}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.974424653680109*^9},
+ CellLabel->
+  "Out[1728]=",ExpressionUUID->"57bc9197-0852-445d-9c6b-9c4e260c6aa2"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "\[Eta]"}], ",", 
+   RowBox[{"1", "-", "\[Sigma]"}], ",", 
+   RowBox[{"-", "\[Sigma]"}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.9744246536812277`*^9},
+ CellLabel->
+  "Out[1729]=",ExpressionUUID->"a84ae046-c5ee-4637-8927-6357ae8db772"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"\[Delta]", ",", 
+   RowBox[{"1", "-", 
+    RowBox[{"2", " ", "\[Epsilon]"}]}], ",", "\[Eta]"}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.974424653682158*^9},
+ CellLabel->
+  "Out[1730]=",ExpressionUUID->"948826d0-e2ab-46c0-b80d-987793d64b2f"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "\[Eta]"}], ",", 
+   RowBox[{"\[Delta]", "-", "\[Sigma]"}], ",", 
+   RowBox[{"1", "-", 
+    RowBox[{"2", " ", "\[Epsilon]"}], "-", "\[Sigma]"}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.9744246536832542`*^9},
+ CellLabel->
+  "Out[1731]=",ExpressionUUID->"b3697c68-9df4-43ca-9ce1-9dad71470c4a"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "\[Eta]"}], ",", 
+   RowBox[{
+    FractionBox["1", 
+     RowBox[{"2", " ", "\[Delta]", " ", 
+      RowBox[{"(", 
+       RowBox[{"\[Delta]", "-", "\[Eta]"}], ")"}]}]], 
+    RowBox[{"(", 
+     RowBox[{"\[Delta]", "+", 
+      SuperscriptBox["\[Delta]", "2"], "-", "\[Epsilon]", "+", 
+      RowBox[{
+       SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]"}], "-", 
+      RowBox[{"2", " ", "\[Delta]", " ", 
+       SuperscriptBox["\[Epsilon]", "2"]}], "-", 
+      RowBox[{"\[Delta]", " ", "\[Eta]"}], "-", 
+      RowBox[{"\[Delta]", " ", "\[Epsilon]", " ", "\[Eta]"}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "-", 
+      RowBox[{"\[Sqrt]", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["\[Delta]", "2"], "+", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"]}], "+", 
+         SuperscriptBox["\[Delta]", "4"], "-", 
+         RowBox[{"2", " ", "\[Delta]", " ", "\[Epsilon]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]"}], "+", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Epsilon]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "4"], " ", "\[Epsilon]"}], "+", 
+         SuperscriptBox["\[Epsilon]", "2"], "-", 
+         RowBox[{"6", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "-", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "4"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "+", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "3"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "3"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "4"]}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Eta]"}], "+", 
+         RowBox[{"2", " ", "\[Delta]", " ", "\[Epsilon]", " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]", " ", "\[Eta]"}],
+          "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Epsilon]", " ", "\[Eta]"}],
+          "+", 
+         RowBox[{"6", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"8", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", "\[Eta]"}], "-", 
+         RowBox[{"8", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", "\[Eta]"}], "-", 
+         RowBox[{"8", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "4"], " ", "\[Eta]"}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]", " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "-", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Epsilon]", "4"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}]}], ")"}]}], "-", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["\[Delta]", "2"], " ", "\[Sigma]"}], "+", 
+      RowBox[{"2", " ", "\[Delta]", " ", "\[Eta]", " ", "\[Sigma]"}]}], 
+     ")"}]}], ",", 
+   RowBox[{
+    FractionBox["1", 
+     RowBox[{"2", " ", "\[Delta]", " ", 
+      RowBox[{"(", 
+       RowBox[{"\[Delta]", "-", "\[Eta]"}], ")"}]}]], 
+    RowBox[{"(", 
+     RowBox[{"\[Delta]", "+", 
+      SuperscriptBox["\[Delta]", "2"], "-", "\[Epsilon]", "+", 
+      RowBox[{
+       SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]"}], "-", 
+      RowBox[{"2", " ", "\[Delta]", " ", 
+       SuperscriptBox["\[Epsilon]", "2"]}], "-", 
+      RowBox[{"\[Delta]", " ", "\[Eta]"}], "-", 
+      RowBox[{"\[Delta]", " ", "\[Epsilon]", " ", "\[Eta]"}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "+", 
+      RowBox[{"\[Sqrt]", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["\[Delta]", "2"], "+", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"]}], "+", 
+         SuperscriptBox["\[Delta]", "4"], "-", 
+         RowBox[{"2", " ", "\[Delta]", " ", "\[Epsilon]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]"}], "+", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Epsilon]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "4"], " ", "\[Epsilon]"}], "+", 
+         SuperscriptBox["\[Epsilon]", "2"], "-", 
+         RowBox[{"6", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "-", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "4"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"]}], "+", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "3"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "3"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "4"]}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Eta]"}], "+", 
+         RowBox[{"2", " ", "\[Delta]", " ", "\[Epsilon]", " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]", " ", "\[Eta]"}],
+          "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", "\[Epsilon]", " ", "\[Eta]"}],
+          "+", 
+         RowBox[{"6", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "+", 
+         RowBox[{"8", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "3"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", "\[Eta]"}], "-", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", "\[Eta]"}], "-", 
+         RowBox[{"8", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", "\[Eta]"}], "-", 
+         RowBox[{"8", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "4"], " ", "\[Eta]"}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "-", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["\[Delta]", "2"], " ", "\[Epsilon]", " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "-", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{
+          SuperscriptBox["\[Delta]", "2"], " ", 
+          SuperscriptBox["\[Epsilon]", "2"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{"4", " ", "\[Delta]", " ", 
+          SuperscriptBox["\[Epsilon]", "3"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}], "+", 
+         RowBox[{"4", " ", 
+          SuperscriptBox["\[Epsilon]", "4"], " ", 
+          SuperscriptBox["\[Eta]", "2"]}]}], ")"}]}], "-", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["\[Delta]", "2"], " ", "\[Sigma]"}], "+", 
+      RowBox[{"2", " ", "\[Delta]", " ", "\[Eta]", " ", "\[Sigma]"}]}], 
+     ")"}]}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.9730794297675037`*^9, {3.973082875392006*^9, 3.973082938560096*^9}, 
+   3.9730832201056557`*^9, {3.973083343395866*^9, 3.973083372698782*^9}, 
+   3.973344172403077*^9, 3.9733444455654097`*^9, {3.973344784824985*^9, 
+   3.9733448422684717`*^9}, {3.973344972250248*^9, 3.973345043363666*^9}, {
+   3.9733451583433104`*^9, 3.9733451764028463`*^9}, 3.973345886276389*^9, 
+   3.973346012604508*^9, 3.97334606436596*^9, 3.973347347140005*^9, 
+   3.97334748672987*^9, 3.973683190026052*^9, 3.973685715754366*^9, {
+   3.973689022279194*^9, 3.973689045117167*^9}, 3.97442461045716*^9, 
+   3.974424653685309*^9},
+ CellLabel->
+  "Out[1732]=",ExpressionUUID->"98c94fb9-979b-4ccc-aa1c-5231c38c6cf4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`p$$ = 
+    46.800000000000004`, $CellContext`\[Delta]$$ = -2.3999999999999972`, \
+$CellContext`\[Epsilon]$$ = 7.8, $CellContext`\[Sigma]$$ = 5.9, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`p$$], 10}, -50, 50, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 1}, 0, 10, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 1}, 0, 10, ControlType -> Manipulator}},
+     Typeset`size$$ = {360., {174.0071349984966, 179.73906842404978`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`p$$ = 10, $CellContext`\[Delta]$$ = 
+        10, $CellContext`\[Epsilon]$$ = 1, $CellContext`\[Sigma]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[{
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`p$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`h, 
+           0, $CellContext`a], 1], 
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`p$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`h, 
+           0, $CellContext`a], 3]}, {$CellContext`h, -10, 
+         10}, {$CellContext`a, -10, 10}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}]],
+       "Specifications" :> {{{$CellContext`\[Delta]$$, 10}, -50, 
+         50}, {{$CellContext`p$$, 10}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 1}, 0, 
+         10}, {{$CellContext`\[Sigma]$$, 1}, 0, 10}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {258.2679748422467, 263.99990826779987`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Input",
+ CellChangeTimes->{3.973081687803344*^9},
+ CellLabel->
+  "In[466]:=",ExpressionUUID->"f505133b-844d-40b7-b625-cd7c35a147b4"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`p$$ = -46.6, $CellContext`\[Delta]$$ = \
+-2.3999999999999972`, $CellContext`\[Epsilon]$$ = 
+    0.7000000000000001, $CellContext`\[Sigma]$$ = 2.08, Typeset`show$$ = True,
+     Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`\[Delta]$$], -2.3999999999999972`}, -50, 50, 
+      ControlType -> Manipulator}, {{
+       Hold[$CellContext`p$$], 46.800000000000004`}, -50, 50, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Epsilon]$$], 0.}, 0, 10, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Sigma]$$], 4.86}, 0, 10, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {174.0071349984966, 179.73906842404978`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`p$$ = 
+        46.800000000000004`, $CellContext`\[Delta]$$ = -2.3999999999999972`, \
+$CellContext`\[Epsilon]$$ = 0., $CellContext`\[Sigma]$$ = 4.86}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[{
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`p$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`h, 
+           0, $CellContext`a], 1], 
+         Part[
+          $CellContext`f[$CellContext`\[Delta]$$, $CellContext`p$$, \
+$CellContext`\[Epsilon]$$, $CellContext`\[Sigma]$$, $CellContext`h, 
+           0, $CellContext`a], 3]}, {$CellContext`h, -10, 
+         10}, {$CellContext`a, -10, 10}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Aliens-a"}, 
+        GridLines -> {{0}, {0}}, GridLinesStyle -> Directive[{Thick, Black}]],
+       "Specifications" :> {{{$CellContext`\[Delta]$$, -2.3999999999999972`}, \
+-50, 50}, {{$CellContext`p$$, 46.800000000000004`}, -50, 
+         50}, {{$CellContext`\[Epsilon]$$, 0.}, 0, 
+         10}, {{$CellContext`\[Sigma]$$, 4.86}, 0, 10}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{402.6, {258.2679748422467, 263.99990826779987`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.973074417819275*^9, 3.973074464168705*^9, 3.9730745128896008`*^9, 
+   3.973074581964862*^9, 3.973074631862131*^9, {3.9730746791563997`*^9, 
+   3.9730747038688517`*^9}, 3.973074770601273*^9, {3.973074833710956*^9, 
+   3.973074857859852*^9}, 3.973074937230296*^9, 3.973075060146649*^9, 
+   3.9730751470307302`*^9, 3.973075220015696*^9, {3.973075631566608*^9, 
+   3.97307565096087*^9}, 3.973075705354631*^9, 3.973075745815034*^9, 
+   3.973076005293075*^9, 3.9730762832175007`*^9, 3.973076313451631*^9, 
+   3.9730776818366947`*^9, 3.9730789572270937`*^9, 3.973079172233881*^9, 
+   3.97307943133351*^9, 3.973081688028624*^9},
+ CellLabel->
+  "Out[466]=",ExpressionUUID->"d1780ec0-26c8-4cdd-a11d-2ad1f2c7696d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Most", "@", 
+  RowBox[{"f", "[", 
+   RowBox[{
+   "10", ",", "10", ",", "1", ",", "1", ",", "0", ",", "0", ",", "0"}], 
+   "]"}]}]], "Input",
+ CellChangeTimes->{{3.97307501345527*^9, 3.973075051768489*^9}, {
+  3.973075127333026*^9, 3.9730751295026484`*^9}},
+ CellLabel->
+  "In[384]:=",ExpressionUUID->"791ea2fc-1074-4c47-907a-154240302323"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", "0"}], "}"}]], "Output",
+ CellChangeTimes->{{3.973075039851462*^9, 3.973075052911482*^9}, 
+   3.973075135319463*^9},
+ CellLabel->
+  "Out[384]=",ExpressionUUID->"cbc9d93f-3439-4482-bc50-71ba6b2c1183"]
+}, Open  ]]
+},
+WindowSize->{800, 637},
+WindowMargins->{{Automatic, 16}, {-75, Automatic}},
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"db4b3cb7-397f-4b92-a26e-28e4c94550e4"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 203, 4, 27, "Input",ExpressionUUID->"1426064d-8e30-4fe4-b708-c227da96f14b"],
+Cell[782, 28, 462, 10, 26, "Message",ExpressionUUID->"2d7a77d5-2588-4025-ab02-23724314a6ab"],
+Cell[1247, 40, 3641, 53, 26, "Message",ExpressionUUID->"b5514c8a-f7fb-4e34-b89a-3e33b2040839"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4925, 98, 13184, 308, 789, "Input",ExpressionUUID->"fd23bbda-7991-47a3-8b84-9dc787ce8c54"],
+Cell[18112, 408, 2157, 41, 32, "Output",ExpressionUUID->"6a245f95-80da-4341-a528-1a584a0e18d6"],
+Cell[20272, 451, 4219, 75, 536, "Output",ExpressionUUID->"5d42de79-ec21-d142-8147-7bb1614fd318"],
+Cell[24494, 528, 4507, 81, 536, "Output",ExpressionUUID->"dafe3916-86db-9943-8920-2952ec858681"],
+Cell[29004, 611, 4248, 76, 536, "Output",ExpressionUUID->"c5491c81-825c-cf45-8d85-05a02e0813c6"],
+Cell[33255, 689, 372, 10, 26, "Message",ExpressionUUID->"b9837ec4-be01-ab4a-84ec-bcbf5e51d517"],
+Cell[33630, 701, 2694, 59, 96, "Output",ExpressionUUID->"6b8b884d-27a3-8a46-9073-c0beb11dc6fb"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[36361, 765, 2924, 58, 532, "Input",ExpressionUUID->"95912ef5-a921-4bab-ac04-f1aba1ae3a83"],
+Cell[39288, 825, 4253, 77, 536, "Output",ExpressionUUID->"3e2286b0-e907-4cad-bdb0-7c1e80ea7828"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[43578, 907, 3435, 68, 560, "Input",ExpressionUUID->"23913cd2-e449-4a81-a5f4-27607feff62a"],
+Cell[47016, 977, 4608, 85, 564, "Output",ExpressionUUID->"fa7ca656-113a-4fa8-9045-975e1f9b9cfa"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[51661, 1067, 3911, 95, 354, "Input",ExpressionUUID->"8ba2e1c6-728d-4d25-bb95-0c466852b9a2"],
+Cell[55575, 1164, 2080, 45, 32, "Output",ExpressionUUID->"7e5a5fd8-3188-4074-8cca-a526503387ab"],
+Cell[57658, 1211, 1401, 23, 32, "Output",ExpressionUUID->"794293cf-9a5d-4b06-8087-f0286239ed48"],
+Cell[59062, 1236, 1377, 22, 32, "Output",ExpressionUUID->"57bc9197-0852-445d-9c6b-9c4e260c6aa2"],
+Cell[60442, 1260, 1455, 25, 32, "Output",ExpressionUUID->"a84ae046-c5ee-4637-8927-6357ae8db772"],
+Cell[61900, 1287, 1442, 24, 32, "Output",ExpressionUUID->"948826d0-e2ab-46c0-b80d-987793d64b2f"],
+Cell[63345, 1313, 1511, 26, 32, "Output",ExpressionUUID->"b3697c68-9df4-43ca-9ce1-9dad71470c4a"],
+Cell[64859, 1341, 10062, 217, 219, "Output",ExpressionUUID->"98c94fb9-979b-4ccc-aa1c-5231c38c6cf4"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[74958, 1563, 3012, 58, 535, "Input",ExpressionUUID->"f505133b-844d-40b7-b625-cd7c35a147b4"],
+Cell[77973, 1623, 3743, 70, 539, "Output",ExpressionUUID->"d1780ec0-26c8-4cdd-a11d-2ad1f2c7696d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[81753, 1698, 363, 9, 28, "Input",ExpressionUUID->"791ea2fc-1074-4c47-907a-154240302323"],
+Cell[82119, 1709, 248, 6, 32, "Output",ExpressionUUID->"cbc9d93f-3439-4482-bc50-71ba6b2c1183"]
+}, Open  ]]
+}
+]
+*)
+

@@ -1,0 +1,668 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     30705,        660]
+NotebookOptionsPosition[     29320,        632]
+NotebookOutlinePosition[     29711,        648]
+CellTagsIndexPosition[     29668,        645]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"f", "=", 
+     RowBox[{"Function", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"p", ",", "\[Delta]", ",", "h", ",", "z"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"h", " ", 
+           RowBox[{"(", 
+            RowBox[{"1", "-", 
+             RowBox[{"h", "/", "p"}]}], ")"}]}], "-", 
+          RowBox[{"h", " ", "z"}]}], ",", 
+         RowBox[{"\[Delta]", " ", "h", " ", "z"}]}], "}"}]}], "]"}]}], ";"}], 
+   "\[IndentingNewLine]", 
+   RowBox[{"Manipulate", "[", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"StreamPlot", "[", 
+      RowBox[{
+       RowBox[{"f", "[", 
+        RowBox[{"p", ",", "\[Delta]", ",", "h", ",", "z"}], "]"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"h", ",", 
+         RowBox[{"-", "2"}], ",", "10"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"z", ",", 
+         RowBox[{"-", "2"}], ",", "10"}], "}"}], ",", " ", 
+       RowBox[{"FrameLabel", "->", 
+        RowBox[{"{", 
+         RowBox[{"\"\<Scale Humans-h\>\"", ",", 
+          " ", "\"\<Scale Zombies-z\>\""}], "}"}]}], ",", 
+       RowBox[{"Epilog", "->", " ", 
+        RowBox[{"{", 
+         RowBox[{"Red", ",", " ", 
+          RowBox[{"PointSize", "[", "Large", "]"}], ",", " ", 
+          RowBox[{"Point", "[", 
+           RowBox[{"{", 
+            RowBox[{"p", ",", "0"}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0", ",", "0"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"0", ",", "100"}], "}"}]}], "}"}], "]"}]}], "}"}]}], ",", 
+       RowBox[{"GridLines", "->", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"{", "0", "}"}], ",", 
+          RowBox[{"{", "0", "}"}]}], "}"}]}], ",", 
+       RowBox[{"GridLinesStyle", "->", 
+        RowBox[{"Directive", "[", 
+         RowBox[{"{", 
+          RowBox[{"Thick", ",", " ", "Black"}], "}"}], "]"}]}]}], "]"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"p", ",", "10"}], "}"}], ",", "0", ",", "50"}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"\[Delta]", ",", "10"}], "}"}], ",", 
+       RowBox[{"-", "50"}], ",", "50"}], "}"}]}], "\n", "]"}], 
+   "\[IndentingNewLine]", "\n", 
+   RowBox[{"Solve", "[", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"f", "[", 
+       RowBox[{"p", ",", "\[Delta]", ",", "h", ",", "z"}], "]"}], "==", "0"}],
+      ",", 
+     RowBox[{"{", 
+      RowBox[{"h", ",", "z"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+   RowBox[{"J", "=", 
+    RowBox[{"Grad", "[", 
+     RowBox[{
+      RowBox[{"f", "[", 
+       RowBox[{"p", ",", "\[Delta]", ",", "h", ",", "z"}], "]"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"h", ",", "z"}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"J0z", "=", 
+     RowBox[{"J", "/.", " ", 
+      RowBox[{"{", 
+       RowBox[{"h", "->", "0"}], "}"}]}]}], ";"}], "\n", 
+   RowBox[{"Eigenvalues", "[", "J0z", "]"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"Jp0", "=", 
+     RowBox[{"J", "/.", " ", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"h", "->", "p"}], ",", 
+        RowBox[{"z", "->", "0"}]}], "}"}]}]}], ";"}], "\n", 
+   RowBox[{"Eigenvalues", "[", "Jp0", "]"}], "\n", "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{
+    "Draw", " ", "the", " ", "Population", " ", "vs", " ", "Time", " ", 
+     "diagram"}], "*)"}], "\n", 
+   RowBox[{"Manipulate", "[", 
+    RowBox[{
+     RowBox[{"Module", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"system", ",", "sol"}], "}"}], ",", 
+       RowBox[{"(*", "\:5fae\:5206\:65b9\:7a0b", "*)"}], 
+       RowBox[{
+        RowBox[{"system", "=", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{
+            RowBox[{
+             RowBox[{"h", "'"}], "[", "t", "]"}], "==", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"h", "[", "t", "]"}], " ", 
+              RowBox[{"(", 
+               RowBox[{"1", "-", 
+                RowBox[{
+                 RowBox[{"h", "[", "t", "]"}], "/", "p"}]}], ")"}]}], "-", 
+             RowBox[{
+              RowBox[{"h", "[", "t", "]"}], " ", 
+              RowBox[{"z", "[", "t", "]"}]}]}]}], ",", 
+           RowBox[{
+            RowBox[{
+             RowBox[{"z", "'"}], "[", "t", "]"}], "==", 
+            RowBox[{"\[Delta]", " ", 
+             RowBox[{"h", "[", "t", "]"}], " ", 
+             RowBox[{"z", "[", "t", "]"}]}]}]}], "}"}]}], ";", 
+        "\[IndentingNewLine]", 
+        RowBox[{"(*", "\:6570\:503c\:89e3", "*)"}], 
+        RowBox[{"sol", "=", 
+         RowBox[{
+          RowBox[{"NDSolve", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{"system", ",", 
+              RowBox[{
+               RowBox[{"h", "[", "0", "]"}], "==", "h0"}], ",", 
+              RowBox[{
+               RowBox[{"z", "[", "0", "]"}], "==", "z0"}]}], "}"}], ",", 
+            RowBox[{"{", 
+             RowBox[{"h", ",", "z"}], "}"}], ",", 
+            RowBox[{"{", 
+             RowBox[{"t", ",", "0", ",", "50"}], "}"}]}], "]"}], "[", 
+          RowBox[{"[", "1", "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+        RowBox[{"(*", "\:65f6\:95f4\:6f14\:5316\:56fe", "*)"}], 
+        RowBox[{"Plot", "[", 
+         RowBox[{
+          RowBox[{"Evaluate", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{"h", "[", "t", "]"}], ",", 
+              RowBox[{"z", "[", "t", "]"}]}], "}"}], "/.", " ", "sol"}], 
+           "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"t", ",", "0", ",", "10"}], "}"}], ",", 
+          RowBox[{"PlotStyle", "->", 
+           RowBox[{"{", 
+            RowBox[{"Blue", ",", "Red"}], "}"}]}], ",", 
+          RowBox[{"PlotRange", "->", 
+           RowBox[{"{", 
+            RowBox[{"0", ",", "2"}], "}"}]}], ",", 
+          RowBox[{"PlotLegends", "->", 
+           RowBox[{"{", 
+            RowBox[{"\"\<Humans (h)\>\"", ",", "\"\<Zombies (z)\>\""}], 
+            "}"}]}], ",", 
+          RowBox[{"Frame", "->", "True"}], ",", 
+          RowBox[{"FrameLabel", "->", 
+           RowBox[{"{", 
+            RowBox[{"\"\<Time\>\"", ",", "\"\<Population\>\""}], "}"}]}]}], 
+         "]"}]}]}], "]"}], ",", 
+     RowBox[{"(*", "\:63a7\:5236\:53c2\:6570", "*)"}], 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"p", ",", "1"}], "}"}], ",", "0.1", ",", "5"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"\[Delta]", ",", "1"}], "}"}], ",", 
+       RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"h0", ",", "0.9"}], "}"}], ",", "0.01", ",", "1"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"z0", ",", "0.1"}], "}"}], ",", "0.01", ",", "1"}], "}"}]}], 
+    "]"}], "\n", "\n"}]}]], "Input",
+ CellChangeTimes->{{3.972790331256729*^9, 3.972790341195785*^9}, {
+   3.972790696695794*^9, 3.9727907238327627`*^9}, {3.972790812562056*^9, 
+   3.9727908332056828`*^9}, {3.9727908963354387`*^9, 3.972790926629006*^9}, {
+   3.972791004256365*^9, 3.97279103536684*^9}, {3.9727910810661917`*^9, 
+   3.9727911056529837`*^9}, {3.972791143426743*^9, 3.972791156782371*^9}, {
+   3.9727914879390182`*^9, 3.972791514467787*^9}, {3.9727915514535217`*^9, 
+   3.972791695416842*^9}, {3.972791781507592*^9, 3.972791808335581*^9}, {
+   3.972816746164674*^9, 3.972816840744068*^9}, {3.972816974731069*^9, 
+   3.972816999987228*^9}, {3.972817449779916*^9, 3.9728174675473967`*^9}, {
+   3.972881561882773*^9, 3.972881643559639*^9}, {3.972881729734077*^9, 
+   3.9728817932299967`*^9}, {3.972882034335939*^9, 3.9728820372506447`*^9}, {
+   3.972882466005596*^9, 3.9728825057477207`*^9}, {3.972882639026052*^9, 
+   3.972882695397831*^9}, {3.972882773851468*^9, 3.972882795091708*^9}, {
+   3.9728828272959137`*^9, 3.972882831303425*^9}, {3.972883146676998*^9, 
+   3.972883149995027*^9}, {3.9728833210294523`*^9, 3.972883381703765*^9}, {
+   3.9728834774964733`*^9, 3.972883491145176*^9}, {3.972883599461319*^9, 
+   3.9728836123298807`*^9}, {3.97288366707051*^9, 3.9728837030179787`*^9}, {
+   3.9728837504891567`*^9, 3.972883754964126*^9}, 3.9728838403609743`*^9, {
+   3.9728840365327682`*^9, 3.972884064177937*^9}, 3.972884174474183*^9, {
+   3.9728842130589113`*^9, 3.972884300653605*^9}, {3.972884462020975*^9, 
+   3.972884509161223*^9}, {3.9728849913975887`*^9, 3.97288499674067*^9}, {
+   3.972885092982197*^9, 3.9728852852439203`*^9}, 3.972885328254895*^9, {
+   3.9728856461453447`*^9, 3.9728856896707497`*^9}, {3.972910911510507*^9, 
+   3.9729109395008097`*^9}, {3.972911024520194*^9, 3.9729110570798807`*^9}, {
+   3.9729110975774813`*^9, 3.9729111878694563`*^9}, 3.9729112185279016`*^9, {
+   3.972911324459742*^9, 3.9729113378007593`*^9}, {3.972911395502439*^9, 
+   3.972911396779112*^9}, {3.9729118851573677`*^9, 3.972911949555779*^9}, {
+   3.9729121389900007`*^9, 3.9729121394625673`*^9}, 3.972912169518898*^9, {
+   3.9729124433814783`*^9, 3.972912489724101*^9}, {3.9729151832926083`*^9, 
+   3.97291521358149*^9}, {3.972915272398159*^9, 3.9729152993309507`*^9}, {
+   3.972915521478322*^9, 3.9729155714884853`*^9}, {3.972915713247032*^9, 
+   3.972915938121812*^9}, {3.972915977326139*^9, 3.9729160181418447`*^9}, {
+   3.9729160617696123`*^9, 3.972916125068306*^9}, {3.972916159926203*^9, 
+   3.972916175514462*^9}, {3.972916371636601*^9, 3.972916373324951*^9}, {
+   3.9729896780997353`*^9, 3.972989680544129*^9}, {3.97437007445774*^9, 
+   3.974370080910573*^9}, {3.9743704452091846`*^9, 3.9743704766910257`*^9}, {
+   3.974370547105996*^9, 3.974370611549653*^9}, {3.97437084378115*^9, 
+   3.9743708563459587`*^9}, {3.97437094834385*^9, 3.974370981449128*^9}, {
+   3.974371663473742*^9, 3.9743716863693247`*^9}, {3.9743722441565237`*^9, 
+   3.974372252750496*^9}, {3.974372313500108*^9, 3.974372329739657*^9}, 
+   3.97437266104312*^9, {3.974372765060565*^9, 3.974372828124672*^9}, {
+   3.974372899164446*^9, 3.9743729692169313`*^9}, {3.974373002975849*^9, 
+   3.97437300622604*^9}, {3.974373927845134*^9, 3.974373986697838*^9}, {
+   3.974374439710301*^9, 3.97437446081772*^9}, {3.974374906591967*^9, 
+   3.974374923252692*^9}, {3.974375406084646*^9, 3.974375409064522*^9}, {
+   3.9743755677167*^9, 3.9743755682889977`*^9}, {3.974375697186493*^9, 
+   3.9743757005111513`*^9}, {3.974375743922797*^9, 3.974375747417482*^9}, 
+   3.9743779006151667`*^9, {3.97439904308388*^9, 
+   3.97439906709367*^9}},ExpressionUUID->"fc6f4818-d87b-4835-972e-\
+8537a9f96059"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`p$$ = 10, $CellContext`\[Delta]$$ = 10, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`p$$], 10}, 0, 50, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Delta]$$], 10}, -50, 50, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {176.78789605034723`, 182.51982964409723`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`p$$ = 10, $CellContext`\[Delta]$$ = 10}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        $CellContext`f[$CellContext`p$$, $CellContext`\[Delta]$$, \
+$CellContext`h, $CellContext`z], {$CellContext`h, -2, 
+         10}, {$CellContext`z, -2, 10}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Zombies-z"}, Epilog -> {Red, 
+          PointSize[Large], 
+          Point[{$CellContext`p$$, 0}], 
+          Line[{{0, 0}, {0, 100}}]}, GridLines -> {{0}, {0}}, GridLinesStyle -> 
+        Directive[{Thick, Black}]], 
+      "Specifications" :> {{{$CellContext`p$$, 10}, 0, 
+         50}, {{$CellContext`\[Delta]$$, 10}, -50, 50}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{409.1, {239.2583214653863, 244.9902550591363}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.97437790231798*^9},
+ CellLabel->
+  "Out[1492]=",ExpressionUUID->"e8cc7eb4-ba27-4b24-9ada-8b4e5a5f1a67"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Solve", "svars", 
+   "\"Equations may not give solutions for all \\\"solve\\\" variables.\"", 2,
+    1493, 473, 17090933232344880943, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{{3.972916068679595*^9, 3.972916079576079*^9}, {
+   3.97291611289218*^9, 3.9729161271201897`*^9}, 3.972916180164035*^9, 
+   3.972916376151065*^9, 3.97298968318545*^9, 3.973412170339143*^9, 
+   3.974370083940962*^9, {3.974370460675761*^9, 3.974370489862252*^9}, {
+   3.974370594423524*^9, 3.974370613258885*^9}, {3.9743708459162693`*^9, 
+   3.974370858233515*^9}, 3.974371005420128*^9, 3.974372691065372*^9, 
+   3.9743728206581373`*^9, {3.9743739301988897`*^9, 3.9743739882299137`*^9}, 
+   3.974374465103672*^9, {3.97437491071488*^9, 3.974374925612884*^9}, 
+   3.9743754119780912`*^9, 3.974375570687537*^9, 3.9743757020536423`*^9, 
+   3.9743757495048723`*^9, 3.9743779029832163`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1491]:=",ExpressionUUID->"5b851294-8c39-4452-b440-197b623a414c"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"h", "\[Rule]", "0"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"h", "\[Rule]", "p"}], ",", 
+     RowBox[{"z", "\[Rule]", "0"}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.974377903014922*^9},
+ CellLabel->
+  "Out[1493]=",ExpressionUUID->"d486f373-6de0-4cff-8182-9384483547a0"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"1", "-", 
+      FractionBox[
+       RowBox[{"2", " ", "h"}], "p"], "-", "z"}], ",", 
+     RowBox[{"-", "h"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"z", " ", "\[Delta]"}], ",", 
+     RowBox[{"h", " ", "\[Delta]"}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.974377903020029*^9},
+ CellLabel->
+  "Out[1494]=",ExpressionUUID->"c4ab5e12-622e-4d91-80f3-c5fea30c1b99"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", 
+   RowBox[{"1", "-", "z"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.974377903024447*^9},
+ CellLabel->
+  "Out[1496]=",ExpressionUUID->"e66ae1b1-3e67-4d5e-bbd5-45fa6af8fff2"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "1"}], ",", 
+   RowBox[{"p", " ", "\[Delta]"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.9743779030280313`*^9},
+ CellLabel->
+  "Out[1498]=",ExpressionUUID->"461c9e59-e0ad-425f-9d89-e3dfb46ec289"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`h0$$ = 0.9, $CellContext`p$$ = 
+    1, $CellContext`z0$$ = 0.1, $CellContext`\[Delta]$$ = 1, Typeset`show$$ = 
+    True, Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`p$$], 1}, 0.1, 5, ControlType -> Manipulator}, {{
+       Hold[$CellContext`\[Delta]$$], 1}, -5, 5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`h0$$], 0.9}, 0.01, 1, ControlType -> Manipulator}, {{
+      
+       Hold[$CellContext`z0$$], 0.1}, 0.01, 1, ControlType -> Manipulator}}, 
+    Typeset`size$$ = {
+    470.31816406249993`, {116.35225854715272`, 122.08419214090274`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`h0$$ = 0.9, $CellContext`p$$ = 
+        1, $CellContext`z0$$ = 0.1, $CellContext`\[Delta]$$ = 1}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> 
+      Module[{$CellContext`system$, $CellContext`sol$}, $CellContext`system$ = \
+{Derivative[
+            1][$CellContext`h][$CellContext`t] == \
+$CellContext`h[$CellContext`t] (
+              1 - $CellContext`h[$CellContext`t]/$CellContext`p$$) - \
+$CellContext`h[$CellContext`t] $CellContext`z[$CellContext`t], 
+           Derivative[
+            1][$CellContext`z][$CellContext`t] == $CellContext`\[Delta]$$ \
+$CellContext`h[$CellContext`t] $CellContext`z[$CellContext`t]}; \
+$CellContext`sol$ = Part[
+           
+           NDSolve[{$CellContext`system$, $CellContext`h[
+              0] == $CellContext`h0$$, $CellContext`z[
+              0] == $CellContext`z0$$}, {$CellContext`h, $CellContext`z}, \
+{$CellContext`t, 0, 50}], 1]; Plot[
+          Evaluate[
+           ReplaceAll[{
+             $CellContext`h[$CellContext`t], 
+             $CellContext`z[$CellContext`t]}, $CellContext`sol$]], \
+{$CellContext`t, 0, 10}, PlotStyle -> {Blue, Red}, PlotRange -> {0, 2}, 
+          PlotLegends -> {"Humans (h)", "Zombies (z)"}, Frame -> True, 
+          FrameLabel -> {"Time", "Population"}]], 
+      "Specifications" :> {{{$CellContext`p$$, 1}, 0.1, 
+         5}, {{$CellContext`\[Delta]$$, 1}, -5, 5}, {{$CellContext`h0$$, 0.9},
+          0.01, 1}, {{$CellContext`z0$$, 0.1}, 0.01, 1}}, "Options" :> {}, 
+      "DefaultOptions" :> {}],
+     ImageSizeCache->{519.4181640625, {208.4226839621918, 214.1546175559418}},
+     
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{3.97291599602435*^9, 3.97291601235959*^9}, {
+   3.972916063345859*^9, 3.972916079588503*^9}, {3.9729161129059153`*^9, 
+   3.972916127130868*^9}, 3.972916180176605*^9, 3.9729163758159323`*^9, 
+   3.972989682177381*^9, 3.973412169456109*^9, 3.974370082976112*^9, {
+   3.974370460342811*^9, 3.974370489597073*^9}, {3.974370594180876*^9, 
+   3.974370612970166*^9}, {3.97437084554714*^9, 3.974370858057514*^9}, 
+   3.9743710051156054`*^9, 3.9743726902758904`*^9, 3.9743728202824297`*^9, {
+   3.974373929762438*^9, 3.9743739879423513`*^9}, 3.974374464782489*^9, {
+   3.974374910417021*^9, 3.974374925446591*^9}, 3.974375411583055*^9, 
+   3.974375570423154*^9, 3.974375701813016*^9, 3.974375748841983*^9, 
+   3.974377903032778*^9},
+ CellLabel->
+  "Out[1499]=",ExpressionUUID->"8b694dae-f402-4f1d-8832-b8d54ca9cc33"]
+}, Open  ]],
+
+Cell[BoxData["\[IndentingNewLine]"], "Input",
+ CellChangeTimes->{{3.972915966738759*^9, 3.9729159667442827`*^9}, 
+   3.972916021217029*^9},
+ CellLabel->
+  "In[300]:=",ExpressionUUID->"6ffdaddf-99b7-4add-9b15-da32f57f7b08"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`p$$ = 115., $CellContext`\[Delta]$$ = 10, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`p$$], 1000}, -1000, 1000, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Delta]$$], 10}, -1000, 1000, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {174.377685546875, 180.109619140625}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`p$$ = 1000, $CellContext`\[Delta]$$ = 10}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        $CellContext`f[$CellContext`h, $CellContext`z, $CellContext`p$$, \
+$CellContext`\[Delta]$$], {$CellContext`h, 0, 100}, {$CellContext`z, 0, 100}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Zombies-z"}, Epilog -> {Red, 
+          PointSize[Large], 
+          Point[{0, $CellContext`z}, {$CellContext`p$$, 0}]}], 
+      "Specifications" :> {{{$CellContext`p$$, 1000}, -1000, 
+         1000}, {{$CellContext`\[Delta]$$, 10}, -1000, 1000}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{409.1, {236.84811096191407`, 242.58004455566407`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Input",
+ CellChangeTimes->{3.9728835358836117`*^9},
+ CellLabel->
+  "In[206]:=",ExpressionUUID->"af8d6949-193a-42a7-a0fd-2338d75b96ea"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`p$$ = 115., $CellContext`\[Delta]$$ = 10, 
+    Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`p$$], 115.}, -1000, 1000, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`\[Delta]$$], 10}, -1000, 1000, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {174.377685546875, 180.109619140625}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`p$$ = 115., $CellContext`\[Delta]$$ = 10}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> StreamPlot[
+        $CellContext`f[$CellContext`h, $CellContext`z, $CellContext`p$$, \
+$CellContext`\[Delta]$$], {$CellContext`h, 0, 100}, {$CellContext`z, 0, 100}, 
+        FrameLabel -> {"Scale Humans-h", "Scale Zombies-z"}, Epilog -> {Red, 
+          PointSize[Large], 
+          Point[{0, $CellContext`z}, {$CellContext`p$$, 0}]}], 
+      "Specifications" :> {{{$CellContext`p$$, 115.}, -1000, 
+         1000}, {{$CellContext`\[Delta]$$, 10}, -1000, 1000}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{409.1, {236.84811096191407`, 242.58004455566407`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.972791171697455*^9, {3.972791632375836*^9, 3.972791662620688*^9}, 
+   3.97279169710962*^9, 3.972791811060853*^9, {3.972816755532242*^9, 
+   3.972816809878703*^9}, 3.972816842164364*^9, {3.972816978568021*^9, 
+   3.972817002066633*^9}, {3.972817451526143*^9, 3.972817469166671*^9}, {
+   3.972881624962904*^9, 3.972881644818911*^9}, 3.972881796889917*^9, 
+   3.972882039658759*^9, 3.972882467300523*^9, 3.972882508288762*^9, 
+   3.9728827977292213`*^9, 3.972882832577505*^9, 3.972883153517871*^9, {
+   3.972883359730653*^9, 3.9728833758364*^9}, 3.972883410239843*^9, {
+   3.972883456414485*^9, 3.972883486050109*^9}, 3.9728835360326767`*^9, 
+   3.972911830090701*^9},
+ CellLabel->
+  "Out[206]=",ExpressionUUID->"bbe97297-d178-4eaa-9e80-6a46fbd3fe25"]
+}, Open  ]]
+},
+WindowSize->{797, 796},
+WindowMargins->{{Automatic, 88}, {Automatic, 0}},
+FrontEndVersion->"14.3 for Mac OS X ARM (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"328bd370-26f4-4260-a877-33cba360c1e9"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 10699, 246, 608, "Input",ExpressionUUID->"fc6f4818-d87b-4835-972e-8537a9f96059"],
+Cell[11278, 270, 3109, 57, 514, "Output",ExpressionUUID->"e8cc7eb4-ba27-4b24-9ada-8b4e5a5f1a67"],
+Cell[14390, 329, 1037, 19, 26, "Message",ExpressionUUID->"5b851294-8c39-4452-b440-197b623a414c"],
+Cell[15430, 350, 1070, 21, 47, "Output",ExpressionUUID->"d486f373-6de0-4cff-8182-9384483547a0"],
+Cell[16503, 373, 1176, 25, 63, "Output",ExpressionUUID->"c4ab5e12-622e-4d91-80f3-c5fea30c1b99"],
+Cell[17682, 400, 926, 16, 47, "Output",ExpressionUUID->"e66ae1b1-3e67-4d5e-bbd5-45fa6af8fff2"],
+Cell[18611, 418, 954, 17, 47, "Output",ExpressionUUID->"461c9e59-e0ad-425f-9d89-e3dfb46ec289"],
+Cell[19568, 437, 4154, 79, 453, "Output",ExpressionUUID->"8b694dae-f402-4f1d-8832-b8d54ca9cc33"]
+}, Open  ]],
+Cell[23737, 519, 222, 4, 49, "Input",ExpressionUUID->"6ffdaddf-99b7-4add-9b15-da32f57f7b08"],
+Cell[CellGroupData[{
+Cell[23984, 527, 2335, 45, 492, "Input",ExpressionUUID->"af8d6949-193a-42a7-a0fd-2338d75b96ea"],
+Cell[26322, 574, 2982, 55, 496, "Output",ExpressionUUID->"bbe97297-d178-4eaa-9e80-6a46fbd3fe25"]
+}, Open  ]]
+}
+]
+*)
+
